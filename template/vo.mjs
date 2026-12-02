@@ -40,9 +40,18 @@ const providers = {
     const prev = cfg.lines[i - 1], next = cfg.lines[i + 1];
     const body = { text, model_id: tts.modelId, language_code: LANG, voice_settings: tts.voiceSettings, seed: tts.seed ?? 7,
       ...(prev ? { previous_text: prev } : {}), ...(next ? { next_text: next } : {}) };
-    const r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${tts.voiceId}/with-timestamps?output_format=mp3_44100_128`,
-      { method: "POST", headers: { "xi-api-key": key(tts.keyEnv || "ELEVENLABS_API_KEY"), "Content-Type": "application/json" }, body: JSON.stringify(body) });
-    if (!r.ok) throw new Error(`elevenlabs ${r.status} ${await r.text()}`);
+    // variabel kunci boleh berisi beberapa kunci dipisah koma: dicoba berurutan (kuota habis / ditolak -> kunci berikutnya)
+    const keys = key(tts.keyEnv || "ELEVENLABS_API_KEY").split(",").map((k) => k.trim()).filter(Boolean);
+    let r, err = "";
+    for (const [n, k] of keys.entries()) {
+      r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${tts.voiceId}/with-timestamps?output_format=mp3_44100_128`,
+        { method: "POST", headers: { "xi-api-key": k, "Content-Type": "application/json" }, body: JSON.stringify(body) });
+      if (r.ok) break;
+      err = `elevenlabs ${r.status} (kunci ${n + 1}/${keys.length}) ${await r.text()}`;
+      if (![401, 402, 403, 429].includes(r.status)) break;
+      console.error(err.slice(0, 160), "-> coba kunci berikutnya");
+    }
+    if (!r.ok) throw new Error(err);
     const d = await r.json();
     fs.writeFileSync(out + ".mp3", Buffer.from(d.audio_base64, "base64"));
     ff(["-i", out + ".mp3", "-ar", "44100", "-ac", "1", out]); fs.rmSync(out + ".mp3");

@@ -1,0 +1,36 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "el ji": "LG",
+  "seratus tujuh puluh sembilan ribuan": "179 RIBUAN",
+  "jember": "JEMBER",
+  "sentot": "SENTOT"
+ },
+ "lines": [
+  "Nginep di tengah kota Jember, tapi pagi-pagi lihat sawah sama gunung?",
+  "Ini El Ji Hotel, cuma seratus tujuh puluh sembilan ribuan semalam.",
+  "Tiap lantai ada lounge kecil yang ngadep ke luar.",
+  "Bawa kopi ke sini, sawahnya ijo banget kalau pagi.",
+  "Sorenya duduk lagi di situ, nungguin lampu kota nyala satu-satu.",
+  "Lobinya kinclong, lantainya hitam mengkilap kayak marmer.",
+  "Ada kamar twin juga, pas banget buat jalan bareng teman.",
+  "Kamar double-nya cerah, dindingnya oranye sama biru tua.",
+  "Malamnya papan namanya nyala, gampang dicari dari jalan.",
+  "Mau jajan? Pusat kota tinggal jalan sebentar aja.",
+  "Murah, rapi, pemandangannya bonus.",
+  "Cek tag lokasinya, terus langsung pesan ya."
+ ]
+}
