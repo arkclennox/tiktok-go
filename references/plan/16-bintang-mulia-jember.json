@@ -1,0 +1,258 @@
+{
+ "nama": "Bintang Mulia Hotel & Resto Jember",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "Kolam di tengah,",
+  "resto sendiri"
+ ],
+ "card": {
+  "photo": "gm_010.jpg",
+  "badge": "Bintang 3",
+  "name": "Bintang Mulia",
+  "chips": [
+   "Kolam di tengah",
+   "Resto sendiri"
+  ],
+  "notes": [],
+  "price": "292.528",
+  "priceNote": "per malam · Traveloka",
+  "button": "Pesan",
+  "from": [
+   2,
+   "MULAI"
+  ],
+  "toLineEnd": 2,
+  "countLabel": "MULAI"
+ },
+ "shots": [
+  {
+   "src": "gm_010.jpg",
+   "line": 1,
+   "move": "punch",
+   "in": "cut"
+  },
+  {
+   "src": "gm_097.jpg",
+   "line": 1,
+   "move": "tiltUp",
+   "in": "zoom",
+   "word": "BALKONNYA"
+  },
+  {
+   "src": "gm_035.jpg",
+   "line": 2,
+   "move": "zoomIn",
+   "in": "iris",
+   "layout": "frame",
+   "label": "Jl. Nusantara 18, Kaliwates"
+  },
+  {
+   "src": "gm_108.jpg",
+   "line": 2,
+   "move": "zoomOut",
+   "in": "glitch",
+   "word": "MULAI"
+  },
+  {
+   "src": "gm_026.jpg",
+   "line": 3,
+   "move": "panR",
+   "in": "slice"
+  },
+  {
+   "src": "gm_038.jpg",
+   "line": 3,
+   "move": "drift",
+   "in": "whipR",
+   "word": "TINGGI"
+  },
+  {
+   "src": "gm_076.jpg",
+   "line": 4,
+   "move": "tiltUp",
+   "in": "push"
+  },
+  {
+   "src": "gm_107.jpg",
+   "line": 4,
+   "move": "zoomIn",
+   "in": "flash",
+   "word": "COCOK"
+  },
+  {
+   "src": "gm_024.jpg",
+   "line": 5,
+   "move": "panL",
+   "in": "drop"
+  },
+  {
+   "src": "gm_040.jpg",
+   "line": 5,
+   "move": "zoomOut",
+   "in": "whipU",
+   "word": "COKELAT"
+  },
+  {
+   "src": "gm_043.jpg",
+   "line": 6,
+   "move": "tiltUp",
+   "in": "spin"
+  },
+  {
+   "src": "gm_064.jpg",
+   "line": 7,
+   "move": "ramp",
+   "in": "dip"
+  },
+  {
+   "src": "gm_070.jpg",
+   "line": 8,
+   "move": "panR",
+   "in": "whipL",
+   "layout": "split2",
+   "extra": [
+    "gm_128.jpg"
+   ]
+  },
+  {
+   "src": "gm_104.jpg",
+   "line": 9,
+   "move": "drift",
+   "in": "glitch"
+  },
+  {
+   "src": "gm_008.jpg",
+   "line": 10,
+   "move": "zoomOut",
+   "in": "slice"
+  },
+  {
+   "src": "gm_093.jpg",
+   "line": 10,
+   "move": "panL",
+   "in": "zoom",
+   "word": "TERAS"
+  },
+  {
+   "src": "gm_080.jpg",
+   "line": 11,
+   "move": "dolly3d",
+   "in": "flash"
+  },
+  {
+   "src": "gm_078.jpg",
+   "line": 12,
+   "move": "zoomOut",
+   "in": "leak",
+   "word": "TAG"
+  }
+ ],
+ "titleStyle": "stamp",
+ "priceStyle": "ticket",
+ "look": {
+  "name": "kolam-resto",
+  "font": "archivo",
+  "grade": "punchy",
+  "grain": 0.03,
+  "vignette": 0.2,
+  "shake": 0.15
+ },
+ "emph": [
+  "KOLAM",
+  "BALI",
+  "BINTANG",
+  "292",
+  "LEGA",
+  "WARNA-WARNI",
+  "HANGAT",
+  "BATHTUB",
+  "STEAK",
+  "NGEBUL",
+  "PRASMANAN",
+  "GUNUNGNYA",
+  "NYALA",
+  "TENANG",
+  "RESTO"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "BALI",
+   "fx": "pulse"
+  },
+  {
+   "line": 4,
+   "word": "WARNA-WARNI",
+   "fx": "flash"
+  },
+  {
+   "line": 7,
+   "word": "NGEBUL",
+   "fx": "shake"
+  },
+  {
+   "line": 9,
+   "word": "GUNUNGNYA",
+   "fx": "zoom"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "note"
+  },
+  {
+   "line": 2,
+   "style": "slam"
+  },
+  {
+   "line": 3,
+   "style": "box"
+  },
+  {
+   "line": 4,
+   "style": "karaoke"
+  },
+  {
+   "line": 5,
+   "style": "stack"
+  },
+  {
+   "line": 6,
+   "style": "emph"
+  },
+  {
+   "line": 7,
+   "style": "note"
+  },
+  {
+   "line": 8,
+   "style": "box"
+  },
+  {
+   "line": 9,
+   "style": "slam"
+  },
+  {
+   "line": 10,
+   "style": "karaoke"
+  },
+  {
+   "line": 11,
+   "style": "stack"
+  },
+  {
+   "line": 12,
+   "style": "typeon"
+  }
+ ],
+ "music": {
+  "file": "musik/catchy-fun-guitar-beat.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 12,
+  "word": "TAG"
+ },
+ "tier": "sedang"
+}

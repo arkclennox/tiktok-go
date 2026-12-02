@@ -1,0 +1,35 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "dua ratus sembilan puluh dua ribuan": "292 RIBUAN",
+  "jember": "JEMBER",
+  "bintang mulia": "BINTANG MULIA"
+ },
+ "lines": [
+  "Kamar di Jember yang balkonnya langsung ngadep kolam renang, kayak di Bali.",
+  "Ini Bintang Mulia Jember, mulai dua ratus sembilan puluh dua ribuan semalam.",
+  "Masuk lobinya, langit-langitnya tinggi banget, lega.",
+  "Tangganya ada lukisan warna-warni, cocok banget buat foto.",
+  "Kamarnya hangat, kayu cokelat sama lampu kuning.",
+  "Mau berendam? Ada kamar yang pakai bathtub.",
+  "Laper? Restonya sendiri, steak hotplate-nya masih ngebul.",
+  "Sarapannya prasmanan, ambil sepuasnya ya.",
+  "Sore-sore dari lantai atas, gunungnya kelihatan pas matahari turun.",
+  "Malamnya lampu kolam nyala, duduk di teras aja udah tenang banget.",
+  "Kolam, resto, sama kamar nyaman, semuanya ada di sini kok.",
+  "Mau cobain? Tag lokasinya ada di video ini."
+ ]
+}
