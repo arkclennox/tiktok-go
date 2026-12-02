@@ -1,0 +1,259 @@
+{
+ "nama": "Hotel Fortunagrande Jember",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "Anak betah,",
+  "orang tua santai"
+ ],
+ "card": {
+  "photo": "gm_133.jpg",
+  "badge": "Bintang 4",
+  "name": "Fortunagrande",
+  "chips": [
+   "Kereta mini",
+   "Sirkuit gokart"
+  ],
+  "notes": [],
+  "price": "450.000",
+  "priceNote": "per malam · situs resmi",
+  "button": "Pesan",
+  "from": [
+   2,
+   "MULAI"
+  ],
+  "toLineEnd": 2,
+  "countLabel": "MULAI"
+ },
+ "shots": [
+  {
+   "src": "gm_133.jpg",
+   "line": 1,
+   "move": "roll",
+   "in": "cut"
+  },
+  {
+   "src": "gm_140.jpg",
+   "line": 1,
+   "move": "panR",
+   "in": "whipL",
+   "word": "ATAP"
+  },
+  {
+   "src": "gm_044.jpg",
+   "line": 2,
+   "move": "zoomIn",
+   "in": "iris",
+   "layout": "frame",
+   "label": "Jl. Karimata 43, Sumbersari"
+  },
+  {
+   "src": "gm_001.jpg",
+   "line": 2,
+   "move": "zoomOut",
+   "in": "glitch",
+   "word": "MULAI"
+  },
+  {
+   "src": "gm_138.jpg",
+   "line": 3,
+   "move": "tiltUp",
+   "in": "slice"
+  },
+  {
+   "src": "gm_139.jpg",
+   "line": 3,
+   "move": "zoomIn",
+   "in": "flash",
+   "word": "SIRKUIT"
+  },
+  {
+   "src": "gm_162.jpg",
+   "line": 4,
+   "move": "punch",
+   "in": "whipU"
+  },
+  {
+   "src": "gm_180.jpg",
+   "line": 4,
+   "move": "drift",
+   "in": "dip",
+   "word": "DIKASIH"
+  },
+  {
+   "src": "gm_077.jpg",
+   "line": 5,
+   "move": "panL",
+   "in": "zoom"
+  },
+  {
+   "src": "gm_092.jpg",
+   "line": 5,
+   "move": "zoomIn",
+   "in": "leak",
+   "word": "PLAYGROUND"
+  },
+  {
+   "src": "gm_018.jpg",
+   "line": 6,
+   "move": "drift",
+   "in": "push",
+   "layout": "split2",
+   "extra": [
+    "gm_010.jpg"
+   ]
+  },
+  {
+   "src": "gm_167.jpg",
+   "line": 7,
+   "move": "panR",
+   "in": "whipR"
+  },
+  {
+   "src": "gm_145.jpg",
+   "line": 7,
+   "move": "zoomOut",
+   "in": "spin",
+   "word": "ANTIK"
+  },
+  {
+   "src": "gm_048.jpg",
+   "line": 8,
+   "move": "tiltUp",
+   "in": "dip"
+  },
+  {
+   "src": "gm_083.jpg",
+   "line": 9,
+   "move": "panL",
+   "in": "slice"
+  },
+  {
+   "src": "gm_130.jpg",
+   "line": 10,
+   "move": "zoomOut",
+   "in": "glitch"
+  },
+  {
+   "src": "gm_067.jpg",
+   "line": 11,
+   "move": "ramp",
+   "in": "iris"
+  },
+  {
+   "src": "gm_184.jpg",
+   "line": 12,
+   "move": "zoomOut",
+   "in": "leak",
+   "word": "TAG"
+  }
+ ],
+ "titleStyle": "note",
+ "priceStyle": "card",
+ "look": {
+  "name": "keluarga-rooftop",
+  "font": "anton",
+  "grade": "warm",
+  "grain": 0.03,
+  "vignette": 0.2,
+  "shake": 0.15
+ },
+ "emph": [
+  "KERETA",
+  "BETAH",
+  "FORTUNAGRANDE",
+  "450",
+  "GOKART",
+  "WARNA-WARNI",
+  "DOMBA",
+  "LUCU",
+  "PLAYGROUND",
+  "MURAL",
+  "KOMIK",
+  "ANTIK",
+  "KOLAM",
+  "GUNUNGNYA",
+  "LAMPU",
+  "ANAK"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "KERETA",
+   "fx": "pulse"
+  },
+  {
+   "line": 3,
+   "word": "GOKART",
+   "fx": "shake"
+  },
+  {
+   "line": 6,
+   "word": "KOMIK",
+   "fx": "flash"
+  },
+  {
+   "line": 9,
+   "word": "GUNUNGNYA",
+   "fx": "zoom"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "stack"
+  },
+  {
+   "line": 2,
+   "style": "box"
+  },
+  {
+   "line": 3,
+   "style": "rambu"
+  },
+  {
+   "line": 4,
+   "style": "karaoke"
+  },
+  {
+   "line": 5,
+   "style": "emph"
+  },
+  {
+   "line": 6,
+   "style": "slam"
+  },
+  {
+   "line": 7,
+   "style": "box"
+  },
+  {
+   "line": 8,
+   "style": "emph"
+  },
+  {
+   "line": 9,
+   "style": "rambu"
+  },
+  {
+   "line": 10,
+   "style": "karaoke"
+  },
+  {
+   "line": 11,
+   "style": "stack"
+  },
+  {
+   "line": 12,
+   "style": "typeon"
+  }
+ ],
+ "music": {
+  "file": "musik/rabbit-bop.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 12,
+  "word": "TAG"
+ },
+ "tier": "sedang"
+}

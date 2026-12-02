@@ -1,0 +1,35 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "empat ratus lima puluh ribuan": "450 RIBUAN",
+  "jember": "JEMBER",
+  "fortunagrande": "FORTUNAGRANDE"
+ },
+ "lines": [
+  "Hotel di Jember ini punya kereta mini di atap, anak-anak pasti betah banget.",
+  "Namanya Fortunagrande, harganya mulai empat ratus lima puluh ribuan aja.",
+  "Naik ke rooftop, ada sirkuit gokart lengkap sama ban warna-warni.",
+  "Di sebelahnya ada domba yang bisa dikasih makan, lucu kan?",
+  "Kalau hujan, main aja di playground dalam ruangan.",
+  "Kamarnya penuh mural, kayak tidur di dalam komik.",
+  "Di lantai bawah ada mobil antik yang dipajang, bapak-bapak pasti suka.",
+  "Sorenya berenang di kolam atas, mataharinya turun pelan-pelan.",
+  "Dari balkon, gunungnya kelihatan jelas kalau pagi.",
+  "Malamnya lampu kota Jember kelihatan dari atas.",
+  "Mainan buat anak, pemandangan buat orang tuanya.",
+  "Cek tag lokasinya, terus ajak keluarga ke sini ya."
+ ]
+}
