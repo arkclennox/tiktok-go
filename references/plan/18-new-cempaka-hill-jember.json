@@ -1,0 +1,264 @@
+{
+ "nama": "New Cempaka Hill Hotel Jember",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "Nginep di bukit,",
+  "masih di Jember"
+ ],
+ "card": {
+  "photo": "gm_002.jpg",
+  "badge": "Bintang 3",
+  "name": "New Cempaka Hill",
+  "chips": [
+   "Pemandangan bukit",
+   "Kolam perosotan"
+  ],
+  "notes": [],
+  "price": "253.376",
+  "priceNote": "per malam · Agoda",
+  "button": "Pesan",
+  "from": [
+   2,
+   "CUMA"
+  ],
+  "toLineEnd": 2,
+  "countLabel": "MULAI"
+ },
+ "shots": [
+  {
+   "src": "gm_197.jpg",
+   "line": 1,
+   "move": "roll",
+   "in": "cut"
+  },
+  {
+   "src": "gm_192.jpg",
+   "line": 1,
+   "move": "panR",
+   "in": "push",
+   "word": "BUKIT"
+  },
+  {
+   "src": "gm_002.jpg",
+   "line": 2,
+   "move": "zoomOut",
+   "in": "drop"
+  },
+  {
+   "src": "gm_105.jpg",
+   "line": 2,
+   "move": "zoomIn",
+   "in": "iris",
+   "word": "SEMALAM",
+   "layout": "frame",
+   "label": "Jl. Cempaka 50, Patrang"
+  },
+  {
+   "src": "gm_191.jpg",
+   "line": 3,
+   "move": "drift",
+   "in": "whipD"
+  },
+  {
+   "src": "gm_187.jpg",
+   "line": 3,
+   "move": "zoomIn",
+   "in": "leak",
+   "word": "POHON"
+  },
+  {
+   "src": "gm_218.jpg",
+   "line": 4,
+   "move": "panL",
+   "in": "slice"
+  },
+  {
+   "src": "gm_212.jpg",
+   "line": 4,
+   "move": "zoomIn",
+   "in": "flash",
+   "word": "NAMBAH"
+  },
+  {
+   "src": "gm_015.jpg",
+   "line": 5,
+   "move": "tiltUp",
+   "in": "spin"
+  },
+  {
+   "src": "gm_028.jpg",
+   "line": 6,
+   "move": "zoomIn",
+   "in": "dip",
+   "layout": "split2",
+   "extra": [
+    "gm_194.jpg"
+   ]
+  },
+  {
+   "src": "gm_110.jpg",
+   "line": 7,
+   "move": "panR",
+   "in": "glitch"
+  },
+  {
+   "src": "gm_096.jpg",
+   "line": 7,
+   "move": "drift",
+   "in": "zoom",
+   "word": "JENDELANYA"
+  },
+  {
+   "src": "gm_205.jpg",
+   "line": 8,
+   "move": "zoomOut",
+   "in": "whipL"
+  },
+  {
+   "src": "gm_122.jpg",
+   "line": 8,
+   "move": "panL",
+   "in": "push",
+   "word": "EMPUK"
+  },
+  {
+   "src": "gm_185.jpg",
+   "line": 9,
+   "move": "tiltUp",
+   "in": "iris"
+  },
+  {
+   "src": "gm_102.jpg",
+   "line": 10,
+   "move": "zoomIn",
+   "in": "slice"
+  },
+  {
+   "src": "gm_112.jpg",
+   "line": 11,
+   "move": "ramp",
+   "in": "leak"
+  },
+  {
+   "src": "gm_067.jpg",
+   "line": 11,
+   "move": "panR",
+   "in": "whipR",
+   "word": "PADAHAL"
+  },
+  {
+   "src": "gm_196.jpg",
+   "line": 12,
+   "move": "zoomOut",
+   "in": "drop",
+   "word": "TAG"
+  }
+ ],
+ "titleStyle": "mask",
+ "priceStyle": "count",
+ "look": {
+  "name": "bukit-sejuk",
+  "font": "montserrat",
+  "grade": "cool",
+  "grain": 0.02,
+  "vignette": 0.18,
+  "shake": 0.15
+ },
+ "emph": [
+  "BUKIT",
+  "HIJAU",
+  "CEMPAKA",
+  "250",
+  "POHON",
+  "NAMBAH",
+  "NYEBUR",
+  "PEROSOTANNYA",
+  "DEG-DEGAN",
+  "HUTAN",
+  "EMPUK",
+  "ORANYE",
+  "KELAP-KELIP",
+  "PUNCAK"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "BUKIT",
+   "fx": "pulse"
+  },
+  {
+   "line": 5,
+   "word": "NYEBUR",
+   "fx": "shake"
+  },
+  {
+   "line": 8,
+   "word": "EMPUK",
+   "fx": "flash"
+  },
+  {
+   "line": 10,
+   "word": "KELAP-KELIP",
+   "fx": "zoom"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "slam"
+  },
+  {
+   "line": 2,
+   "style": "note"
+  },
+  {
+   "line": 3,
+   "style": "emph"
+  },
+  {
+   "line": 4,
+   "style": "rambu"
+  },
+  {
+   "line": 5,
+   "style": "karaoke"
+  },
+  {
+   "line": 6,
+   "style": "box"
+  },
+  {
+   "line": 7,
+   "style": "note"
+  },
+  {
+   "line": 8,
+   "style": "rambu"
+  },
+  {
+   "line": 9,
+   "style": "emph"
+  },
+  {
+   "line": 10,
+   "style": "box"
+  },
+  {
+   "line": 11,
+   "style": "karaoke"
+  },
+  {
+   "line": 12,
+   "style": "typeon"
+  }
+ ],
+ "music": {
+  "file": "musik/a-ukulele-tune.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 12,
+  "word": "TAG"
+ },
+ "tier": "sedang"
+}

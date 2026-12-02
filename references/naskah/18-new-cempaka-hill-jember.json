@@ -1,0 +1,35 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "dua ratus lima puluh ribuan": "250 RIBUAN",
+  "jember": "JEMBER",
+  "new cempaka hill": "NEW CEMPAKA HILL"
+ },
+ "lines": [
+  "Baru buka gorden kamar, langsung disambut bukit hijau kayak gini.",
+  "Aku lagi nginep di New Cempaka Hill, semalam cuma dua ratus lima puluh ribuan.",
+  "Turun ke lobi, eh ada pohon di dalam ruangan, adem nih.",
+  "Sarapannya prasmanan, aku sampai nambah dua kali loh.",
+  "Habis makan, aku langsung nyebur ke kolam yang ada perosotannya.",
+  "Tinggi banget perosotannya, aku aja deg-degan.",
+  "Siangnya makan di resto, jendelanya langsung ngadep hutan, adem deh.",
+  "Capek main air, rebahan dulu di kasur, empuk banget sumpah.",
+  "Sore-sore aku duduk di balkon, langitnya oranye, cakep banget.",
+  "Malamnya aku keluar lagi, lampu kota kelap-kelip di bawah sana.",
+  "Rasanya kayak liburan di puncak, padahal masih di Jember, ya.",
+  "Pengen ngerasain juga? Cek tag lokasinya, terus berangkat."
+ ]
+}

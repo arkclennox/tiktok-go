@@ -41,6 +41,11 @@ Proyek baru: `~/rea-video-out/<slug>/` (atau folder yang diminta pemilik) berisi
    kok, sih, deh, nih, ya) di ≥4 baris, kalimat boleh bersambung ke baris berikutnya ("…, / terus …"). Dilarang: potongan deskripsi tanpa kata
    kerja ("Di sekelilingnya, vila-vila beratap genteng merah."), daftar panjang (≥4 koma) dalam satu baris, gaya keterangan foto. Acuan nada: naskah
    01-jetos dan 03-aston.
+   **Sudut pandang: orang yang SEDANG menginap di sana** (pemilik 2026-12-02: "terlalu kaku… lebih seperti membaca apa yang ada di gambar").
+   Narator bercerita pengalamannya saat itu — "aku/kita", waktu sekarang, gerak & rasa ("Baru check-in, langsung buka gorden…", "Pagi-pagi
+   aku turun, eh kolamnya masih sepi", "Kasurnya empuk, susah bangun nih"). Dilarang menjabarkan isi foto dari luar ("Ada kolam renang di
+   sebelahnya", "Kamarnya penuh mural", "Di lantai bawah ada…", "Dari balkon, X kelihatan"). Uji tiap baris: kalau baris itu bisa jadi
+   keterangan foto, tulis ulang jadi kalimat orang yang sedang mengalaminya.
    **Fasilitas yang pasti ada di semua penginapan** (parkir, Wi-Fi/internet, AC, kamar mandi, TV, handuk) JANGAN dijual sebagai keunggulan
    (pemilik: "bukannya semua hotel pasti punya parkiran?"). Sebut hanya kalau benar istimewa dan terlihat di sumber (mis. parkir bus luas).
    Penekanan mengikuti tier (`"tier"` di plan.json):
