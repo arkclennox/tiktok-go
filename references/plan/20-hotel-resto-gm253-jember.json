@@ -1,0 +1,286 @@
+{
+ "nama": "Hotel & Resto GM253 Jember",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "Vespa di lobi,",
+  "resto Chinese"
+ ],
+ "card": {
+  "photo": "gm_054.jpg",
+  "badge": "Bintang 2",
+  "name": "GM253",
+  "chips": [
+   "Resto Chinese",
+   "Vespa di lobi"
+  ],
+  "notes": [],
+  "price": "228.640",
+  "priceNote": "per malam · Traveloka",
+  "button": "Pesan",
+  "from": [
+   2,
+   "SEMALAM"
+  ],
+  "toLineEnd": 2,
+  "countLabel": "MULAI",
+  "stub": "JEMBER"
+ },
+ "shots": [
+  {
+   "src": "gm_040.jpg",
+   "line": 1,
+   "move": "punch",
+   "in": "cut"
+  },
+  {
+   "src": "gm_059.jpg",
+   "line": 1,
+   "move": "tiltUp",
+   "in": "slice",
+   "word": "VESPA"
+  },
+  {
+   "src": "gm_054.jpg",
+   "line": 2,
+   "move": "zoomOut",
+   "in": "drop",
+   "layout": "frame",
+   "label": "Jl. Gajah Mada 253, Kaliwates"
+  },
+  {
+   "src": "gm_073.jpg",
+   "line": 2,
+   "move": "panR",
+   "in": "iris",
+   "word": "SEMALAM"
+  },
+  {
+   "src": "gm_011.jpg",
+   "line": 3,
+   "move": "drift",
+   "in": "flash"
+  },
+  {
+   "src": "gm_013.jpg",
+   "line": 3,
+   "move": "zoomIn",
+   "in": "whipL",
+   "word": "SPREINYA"
+  },
+  {
+   "src": "gm_057.jpg",
+   "line": 4,
+   "move": "tiltUp",
+   "in": "leak"
+  },
+  {
+   "src": "gm_060.jpg",
+   "line": 4,
+   "move": "zoomOut",
+   "in": "dip",
+   "word": "MATAHARINYA"
+  },
+  {
+   "src": "gm_043.jpg",
+   "line": 5,
+   "move": "zoomIn",
+   "in": "whipL",
+   "layout": "split2",
+   "extra": [
+    "gm_049.jpg"
+   ]
+  },
+  {
+   "src": "gm_055.jpg",
+   "line": 5,
+   "move": "ramp",
+   "in": "zoom",
+   "word": "GURIH"
+  },
+  {
+   "src": "gm_024.jpg",
+   "line": 6,
+   "move": "panR",
+   "in": "slice"
+  },
+  {
+   "src": "gm_041.jpg",
+   "line": 6,
+   "move": "zoomIn",
+   "in": "spin",
+   "word": "BERASA"
+  },
+  {
+   "src": "gm_063.jpg",
+   "line": 7,
+   "move": "dolly3d",
+   "in": "whipU"
+  },
+  {
+   "src": "gm_069.jpg",
+   "line": 7,
+   "move": "panL",
+   "in": "iris",
+   "word": "TERAS"
+  },
+  {
+   "src": "gm_084.jpg",
+   "line": 8,
+   "move": "zoomIn",
+   "in": "drop"
+  },
+  {
+   "src": "gm_076.jpg",
+   "line": 8,
+   "move": "panR",
+   "in": "whipR",
+   "word": "PEPOHONAN"
+  },
+  {
+   "src": "gm_102.jpg",
+   "line": 9,
+   "move": "tiltUp",
+   "in": "push"
+  },
+  {
+   "src": "gm_062.jpg",
+   "line": 10,
+   "move": "zoomOut",
+   "in": "dip"
+  },
+  {
+   "src": "gm_056.jpg",
+   "line": 10,
+   "move": "tiltUp",
+   "in": "flash",
+   "word": "NYALA"
+  },
+  {
+   "src": "gm_091.jpg",
+   "line": 11,
+   "move": "drift",
+   "in": "whipD"
+  },
+  {
+   "src": "gm_029.jpg",
+   "line": 11,
+   "move": "panR",
+   "in": "slice",
+   "word": "HARGANYA"
+  },
+  {
+   "src": "gm_025.jpg",
+   "line": 12,
+   "move": "zoomOut",
+   "in": "drop",
+   "word": "LOKASINYA"
+  }
+ ],
+ "titleStyle": "note",
+ "priceStyle": "struk",
+ "look": {
+  "name": "kipas-merah",
+  "font": "anton",
+  "grade": "warm",
+  "grain": 0.03,
+  "vignette": 0.2,
+  "shake": 0.1
+ },
+ "emph": [
+  "VESPA",
+  "GM253",
+  "228",
+  "BERSIH",
+  "REBAHAN",
+  "MATAHARINYA",
+  "GURIH",
+  "KIPAS",
+  "TIONGKOK",
+  "ROTAN",
+  "ADEM",
+  "BATHTUB",
+  "NYALA",
+  "BETAH"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "VESPA",
+   "fx": "pulse"
+  },
+  {
+   "line": 5,
+   "word": "GURIH",
+   "fx": "zoom"
+  },
+  {
+   "line": 6,
+   "word": "KIPAS",
+   "fx": "shake"
+  },
+  {
+   "line": 10,
+   "word": "NYALA",
+   "fx": "flash"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "slam"
+  },
+  {
+   "line": 2,
+   "style": "typeon"
+  },
+  {
+   "line": 3,
+   "style": "note"
+  },
+  {
+   "line": 4,
+   "style": "stack"
+  },
+  {
+   "line": 5,
+   "style": "karaoke"
+  },
+  {
+   "line": 6,
+   "style": "box"
+  },
+  {
+   "line": 7,
+   "style": "slam"
+  },
+  {
+   "line": 8,
+   "style": "note"
+  },
+  {
+   "line": 9,
+   "style": "stack"
+  },
+  {
+   "line": 10,
+   "style": "typeon"
+  },
+  {
+   "line": 11,
+   "style": "box"
+  },
+  {
+   "line": 12,
+   "style": "karaoke"
+  }
+ ],
+ "music": {
+  "file": "musik/tropicorp-advertisement.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 12,
+  "word": "TAG"
+ },
+ "tier": "sedang"
+}

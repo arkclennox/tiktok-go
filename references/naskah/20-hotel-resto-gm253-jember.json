@@ -1,0 +1,35 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "dua ratus dua puluh delapan ribuan": "228 RIBUAN",
+  "jember": "JEMBER",
+  "ge em dua lima tiga": "GM253"
+ },
+ "lines": [
+  "Baru turun dari kamar, aku langsung ketemu vespa merah di lobi kayak gini.",
+  "Namanya Hotel ge em dua lima tiga Jember, semalam cuma dua ratus dua puluh delapan ribuan.",
+  "Kamarku bersih, spreinya putih, bikin pengen rebahan terus.",
+  "Pagi aku buka gorden, sinar mataharinya langsung masuk.",
+  "Laper, turun ke resto, nasi gorengnya gurih banget sumpah.",
+  "Restonya penuh kipas merah, berasa makan di Tiongkok.",
+  "Abis makan, aku ngadem di teras yang lampunya dari rotan.",
+  "Ngopi dulu sambil lihat pepohonan dari meja resto, adem deh.",
+  "Sore balik ke kamar, berendam di bathtub dulu, enak nih.",
+  "Malamnya depan hotel udah nyala, kerasa hangat banget.",
+  "Lobinya nyaman, makan enak, harganya bersahabat, aku sih betah.",
+  "Lokasinya udah aku tag ya, tinggal mampir aja."
+ ]
+}
