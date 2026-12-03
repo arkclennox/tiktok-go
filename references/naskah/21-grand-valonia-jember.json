@@ -1,0 +1,34 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "seratus sembilan puluh enam ribuan": "196 RIBUAN",
+  "jember": "JEMBER"
+ },
+ "lines": [
+  "Baru bangun, aku langsung turun ke kolam yang ada tebing batunya kayak gini.",
+  "Namanya Grand Valonia Jember, semalam cuma seratus sembilan puluh enam ribuan.",
+  "Udah termasuk sarapan, jadi aku ambil nasi sama lauknya dulu.",
+  "Terus aku bawa ke meja kayu, makan sambil ngopi, enak deh.",
+  "Siangnya aku nyebur lagi, airnya biru banget, seger sumpah.",
+  "Abis berenang, aku jalan pelan di taman yang penuh tanaman.",
+  "Balik ke kamar, kasurnya empuk, langsung pengen rebahan.",
+  "Mandinya pakai bathtub, berendam dulu biar badan enteng.",
+  "Malamnya taman kafenya nyala, lampunya cantik banget.",
+  "Pas keluar, gerbang depannya juga ikut nyala kayak gini.",
+  "Ada kolam, ada sarapan, harganya ramah, aku sih pasti balik lagi.",
+  "Mau nyobain juga? Klik tag lokasinya di atas ya."
+ ]
+}

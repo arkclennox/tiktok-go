@@ -1,0 +1,276 @@
+{
+ "nama": "Grand Valonia",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "Kolam tebing,",
+  "196 ribuan"
+ ],
+ "card": {
+  "photo": "gm_054.jpg",
+  "badge": "Hotel, Cafe & Park",
+  "name": "Grand Valonia",
+  "chips": [
+   "Sarapan",
+   "Kolam tebing"
+  ],
+  "notes": [],
+  "price": "196.576",
+  "priceNote": "per malam · Traveloka",
+  "button": "Pesan",
+  "from": [
+   2,
+   "SEMALAM"
+  ],
+  "toLineEnd": 2,
+  "countLabel": "MULAI",
+  "stub": "JEMBER"
+ },
+ "shots": [
+  {
+   "src": "gm_045.jpg",
+   "line": 1,
+   "move": "dolly3d",
+   "in": "cut"
+  },
+  {
+   "src": "gm_050.jpg",
+   "line": 1,
+   "move": "zoomIn",
+   "in": "push",
+   "word": "TEBING"
+  },
+  {
+   "src": "gm_054.jpg",
+   "line": 2,
+   "move": "zoomOut",
+   "in": "drop",
+   "layout": "frame",
+   "label": "Gg. Paving 1, Sumbersari"
+  },
+  {
+   "src": "gm_144.jpg",
+   "line": 2,
+   "move": "tiltUp",
+   "in": "iris",
+   "word": "SEMALAM"
+  },
+  {
+   "src": "gm_077.jpg",
+   "line": 3,
+   "move": "panR",
+   "in": "flash"
+  },
+  {
+   "src": "gm_130.jpg",
+   "line": 3,
+   "move": "zoomIn",
+   "in": "whipU",
+   "word": "NASI"
+  },
+  {
+   "src": "gm_153.jpg",
+   "line": 4,
+   "move": "drift",
+   "in": "leak"
+  },
+  {
+   "src": "gm_010.jpg",
+   "line": 4,
+   "move": "zoomOut",
+   "in": "dip",
+   "word": "NGOPI"
+  },
+  {
+   "src": "gm_119.jpg",
+   "line": 5,
+   "move": "ramp",
+   "in": "zoom"
+  },
+  {
+   "src": "gm_111.jpg",
+   "line": 6,
+   "move": "tiltUp",
+   "in": "slice"
+  },
+  {
+   "src": "gm_081.jpg",
+   "line": 6,
+   "move": "panL",
+   "in": "push",
+   "word": "TAMAN"
+  },
+  {
+   "src": "gm_091.jpg",
+   "line": 7,
+   "move": "zoomIn",
+   "in": "flash"
+  },
+  {
+   "src": "gm_070.jpg",
+   "line": 7,
+   "move": "drift",
+   "in": "glitch",
+   "word": "EMPUK"
+  },
+  {
+   "src": "gm_121.jpg",
+   "line": 8,
+   "move": "tiltDown",
+   "in": "whipL"
+  },
+  {
+   "src": "gm_094.jpg",
+   "line": 9,
+   "move": "panR",
+   "in": "dip"
+  },
+  {
+   "src": "gm_097.jpg",
+   "line": 9,
+   "move": "zoomIn",
+   "in": "spin",
+   "word": "LAMPUNYA"
+  },
+  {
+   "src": "gm_117.jpg",
+   "line": 10,
+   "move": "panR",
+   "in": "flash"
+  },
+  {
+   "src": "gm_139.jpg",
+   "line": 10,
+   "move": "tiltUp",
+   "in": "drop",
+   "word": "GERBANG"
+  },
+  {
+   "src": "gm_005.jpg",
+   "line": 11,
+   "move": "drift",
+   "in": "iris",
+   "layout": "split2",
+   "extra": [
+    "gm_174.jpg"
+   ]
+  },
+  {
+   "src": "gm_108.jpg",
+   "line": 11,
+   "move": "roll",
+   "in": "whipD",
+   "word": "HARGANYA"
+  },
+  {
+   "src": "gm_160.jpg",
+   "line": 12,
+   "move": "zoomIn",
+   "in": "leak",
+   "word": "LOKASINYA"
+  }
+ ],
+ "titleStyle": "type",
+ "priceStyle": "sticker",
+ "look": {
+  "name": "tebing-biru",
+  "font": "fraunces",
+  "grade": "punchy",
+  "grain": 0.03,
+  "vignette": 0.2,
+  "shake": 0.1
+ },
+ "emph": [
+  "TEBING",
+  "196",
+  "SARAPAN",
+  "NGOPI",
+  "BIRU",
+  "TAMAN",
+  "EMPUK",
+  "BATHTUB",
+  "CANTIK",
+  "GERBANG",
+  "BALIK"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "TEBING",
+   "fx": "pulse"
+  },
+  {
+   "line": 5,
+   "word": "BIRU",
+   "fx": "zoom"
+  },
+  {
+   "line": 9,
+   "word": "CANTIK",
+   "fx": "flash"
+  },
+  {
+   "line": 10,
+   "word": "GERBANG",
+   "fx": "shake"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "slam"
+  },
+  {
+   "line": 2,
+   "style": "rambu"
+  },
+  {
+   "line": 3,
+   "style": "note"
+  },
+  {
+   "line": 4,
+   "style": "emph"
+  },
+  {
+   "line": 5,
+   "style": "stack"
+  },
+  {
+   "line": 6,
+   "style": "typeon"
+  },
+  {
+   "line": 7,
+   "style": "rambu"
+  },
+  {
+   "line": 8,
+   "style": "slam"
+  },
+  {
+   "line": 9,
+   "style": "emph"
+  },
+  {
+   "line": 10,
+   "style": "note"
+  },
+  {
+   "line": 11,
+   "style": "stack"
+  },
+  {
+   "line": 12,
+   "style": "typeon"
+  }
+ ],
+ "music": {
+  "file": "musik/upbeat-background-music.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 12,
+  "word": "LOKASINYA"
+ },
+ "tier": "sedang"
+}
