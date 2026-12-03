@@ -1,0 +1,266 @@
+{
+ "nama": "Doho Homestay",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "Kamar bermural",
+  "304 ribuan"
+ ],
+ "card": {
+  "photo": "gm_142.jpg",
+  "badge": "Bintang 2",
+  "name": "Doho Homestay",
+  "chips": [
+   "Sarapan",
+   "Kolam renang"
+  ],
+  "notes": [],
+  "price": "304.704",
+  "priceNote": "per malam · Agoda",
+  "button": "Pesan",
+  "from": [
+   2,
+   "SEMALAM"
+  ],
+  "toLineEnd": 2,
+  "countLabel": "MULAI",
+  "stub": "JEMBER"
+ },
+ "shots": [
+  {
+   "src": "gm_065.jpg",
+   "line": 1,
+   "move": "punch",
+   "in": "cut"
+  },
+  {
+   "src": "gm_050.jpg",
+   "line": 1,
+   "move": "zoomOut",
+   "in": "glitch",
+   "word": "KAMARKU"
+  },
+  {
+   "src": "gm_142.jpg",
+   "line": 2,
+   "move": "zoomIn",
+   "in": "iris",
+   "layout": "frame",
+   "label": "Jl. Doho 8, Sumbersari"
+  },
+  {
+   "src": "gm_005.jpg",
+   "line": 2,
+   "move": "tiltUp",
+   "in": "dip",
+   "word": "SEMALAM"
+  },
+  {
+   "src": "gm_053.jpg",
+   "line": 3,
+   "move": "tiltDown",
+   "in": "zoom"
+  },
+  {
+   "src": "gm_156.jpg",
+   "line": 3,
+   "move": "zoomIn",
+   "in": "slice",
+   "word": "TANAMAN"
+  },
+  {
+   "src": "gm_026.jpg",
+   "line": 4,
+   "move": "panR",
+   "in": "whipL"
+  },
+  {
+   "src": "gm_025.jpg",
+   "line": 4,
+   "move": "drift",
+   "in": "drop",
+   "word": "TAMAN"
+  },
+  {
+   "src": "gm_132.jpg",
+   "line": 5,
+   "move": "zoomOut",
+   "in": "push"
+  },
+  {
+   "src": "gm_128.jpg",
+   "line": 5,
+   "move": "punch",
+   "in": "leak",
+   "word": "NASI"
+  },
+  {
+   "src": "gm_020.jpg",
+   "line": 6,
+   "move": "panL",
+   "in": "spin"
+  },
+  {
+   "src": "gm_042.jpg",
+   "line": 6,
+   "move": "tiltUp",
+   "in": "flash",
+   "word": "KURSI"
+  },
+  {
+   "src": "gm_041.jpg",
+   "line": 7,
+   "move": "drift",
+   "in": "whipU"
+  },
+  {
+   "src": "gm_117.jpg",
+   "line": 7,
+   "move": "zoomIn",
+   "in": "leak",
+   "word": "KOLAM"
+  },
+  {
+   "src": "gm_043.jpg",
+   "line": 8,
+   "move": "panR",
+   "in": "iris"
+  },
+  {
+   "src": "gm_016.jpg",
+   "line": 9,
+   "move": "zoomOut",
+   "in": "dip"
+  },
+  {
+   "src": "gm_064.jpg",
+   "line": 9,
+   "move": "tiltDown",
+   "in": "push",
+   "word": "AIRNYA"
+  },
+  {
+   "src": "gm_006.jpg",
+   "line": 10,
+   "move": "zoomIn",
+   "in": "whipR",
+   "layout": "split2",
+   "extra": [
+    "gm_129.jpg"
+   ]
+  },
+  {
+   "src": "gm_046.jpg",
+   "line": 10,
+   "move": "drift",
+   "in": "flash",
+   "word": "AKU"
+  },
+  {
+   "src": "gm_105.jpg",
+   "line": 11,
+   "move": "zoomIn",
+   "in": "drop",
+   "word": "LOKASINYA"
+  }
+ ],
+ "titleStyle": "stamp",
+ "priceStyle": "count",
+ "look": {
+  "name": "tirai-hijau",
+  "font": "montserrat",
+  "grade": "cool",
+  "grain": 0.03,
+  "vignette": 0.2,
+  "shake": 0.1
+ },
+ "emph": [
+  "BEO",
+  "LUCU",
+  "304",
+  "SARAPAN",
+  "TIRAI",
+  "BIRU",
+  "NASI",
+  "KOLAM",
+  "TENANG",
+  "KACA",
+  "BETAH"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "BEO",
+   "fx": "pulse"
+  },
+  {
+   "line": 3,
+   "word": "TIRAI",
+   "fx": "zoom"
+  },
+  {
+   "line": 9,
+   "word": "KACA",
+   "fx": "flash"
+  },
+  {
+   "line": 10,
+   "word": "BETAH",
+   "fx": "shake"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "note"
+  },
+  {
+   "line": 2,
+   "style": "box"
+  },
+  {
+   "line": 3,
+   "style": "karaoke"
+  },
+  {
+   "line": 4,
+   "style": "slam"
+  },
+  {
+   "line": 5,
+   "style": "rambu"
+  },
+  {
+   "line": 6,
+   "style": "stack"
+  },
+  {
+   "line": 7,
+   "style": "note"
+  },
+  {
+   "line": 8,
+   "style": "karaoke"
+  },
+  {
+   "line": 9,
+   "style": "slam"
+  },
+  {
+   "line": 10,
+   "style": "stack"
+  },
+  {
+   "line": 11,
+   "style": "box"
+  }
+ ],
+ "music": {
+  "file": "musik/tropical-shore-cinematic-edm-music.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 11,
+  "word": "LOKASINYA"
+ },
+ "tier": "sedang"
+}

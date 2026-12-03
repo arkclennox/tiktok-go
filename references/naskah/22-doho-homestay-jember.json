@@ -1,0 +1,34 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "tiga ratus empat ribuan": "304 RIBUAN",
+  "jember": "JEMBER",
+  "hom stei": "HOMESTAY"
+ },
+ "lines": [
+  "Pas bangun, ada burung beo nempel di dinding kamarku, lucu banget.",
+  "Namanya Doho hom stei Jember, semalam tiga ratus empat ribuan, udah sama sarapan.",
+  "Aku buka pintu, eh tanaman gantungnya jatuh kayak tirai.",
+  "Turun dikit, kolamnya biru di tengah taman, sepi lagi.",
+  "Sarapan dulu di resto, nasi gorengnya enak deh.",
+  "Abis makan, aku rebahan di kursi pinggir kolam.",
+  "Siangnya aku ngadem di taman dalam yang ada kolam kecilnya.",
+  "Sorenya duduk di balkon, lihat pohon-pohon tinggi, tenang deh.",
+  "Malamnya kolamnya nyala, airnya kayak kaca.",
+  "Kolam ada, sarapan ada, kamarnya lucu, aku sih betah.",
+  "Penasaran? Langsung klik tag lokasinya ya."
+ ]
+}
