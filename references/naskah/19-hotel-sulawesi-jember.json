@@ -1,0 +1,35 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "dua ratus sepuluh ribuan": "210 RIBUAN",
+  "jember": "JEMBER",
+  "hotel sulawesi": "HOTEL SULAWESI"
+ },
+ "lines": [
+  "Pagi-pagi aku buka pintu kamar, langsung lihat lorong penuh tanaman kayak gini.",
+  "Ini Hotel Sulawesi Jember, tempat aku nginep, semalam dua ratus sepuluh ribuan aja.",
+  "Jalan dikit ke halaman belakang, eh gunungnya kelihatan jelas banget.",
+  "Rumputnya luas, aku sampai duduk lama di sini, adem.",
+  "Sarapan dulu, nasi sama telurnya masih anget, pas banget buat pagi.",
+  "Balik ke kamar lewat lorong yang ada kolam kecilnya, sepi nih.",
+  "Suara pancuran airnya bikin aku ngantuk lagi.",
+  "Kasurnya rapi, aku rebahan sebentar deh.",
+  "Sore-sore duduk di balkon, langitnya mulai oranye.",
+  "Malamnya pulang makan, depan hotelnya udah nyala terang kayak gini.",
+  "Tenang, hijau, dan nggak mahal, cocok buat kabur sebentar dari kerjaan.",
+  "Lokasinya udah aku tag, tinggal berangkat aja ya."
+ ]
+}

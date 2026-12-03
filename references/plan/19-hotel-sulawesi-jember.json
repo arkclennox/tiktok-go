@@ -1,0 +1,272 @@
+{
+ "nama": "Hotel Sulawesi Jember",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "Lorong hijau,",
+  "harga ramah"
+ ],
+ "card": {
+  "photo": "gm_004.jpg",
+  "badge": "Bintang 3",
+  "name": "Hotel Sulawesi",
+  "chips": [
+   "Lorong taman",
+   "Halaman luas"
+  ],
+  "notes": [],
+  "price": "210.560",
+  "priceNote": "per malam · Agoda",
+  "button": "Pesan",
+  "from": [
+   2,
+   "SEMALAM"
+  ],
+  "toLineEnd": 2,
+  "countLabel": "MULAI",
+  "stub": "JEMBER"
+ },
+ "shots": [
+  {
+   "src": "gm_023.jpg",
+   "line": 1,
+   "move": "dolly3d",
+   "in": "cut"
+  },
+  {
+   "src": "gm_156.jpg",
+   "line": 1,
+   "move": "panR",
+   "in": "whipD",
+   "word": "TANAMAN"
+  },
+  {
+   "src": "gm_004.jpg",
+   "line": 2,
+   "move": "zoomOut",
+   "in": "drop",
+   "layout": "frame",
+   "label": "Jl. Letjen Suprapto, Sumbersari"
+  },
+  {
+   "src": "gm_019.jpg",
+   "line": 2,
+   "move": "zoomIn",
+   "in": "iris",
+   "word": "TEMPAT"
+  },
+  {
+   "src": "gm_120.jpg",
+   "line": 3,
+   "move": "tiltUp",
+   "in": "whipU"
+  },
+  {
+   "src": "gm_145.jpg",
+   "line": 3,
+   "move": "zoomIn",
+   "in": "flash",
+   "word": "GUNUNGNYA"
+  },
+  {
+   "src": "gm_123.jpg",
+   "line": 4,
+   "move": "drift",
+   "in": "dip"
+  },
+  {
+   "src": "gm_124.jpg",
+   "line": 4,
+   "move": "panL",
+   "in": "zoom",
+   "word": "DUDUK"
+  },
+  {
+   "src": "gm_194.jpg",
+   "line": 5,
+   "move": "zoomIn",
+   "in": "glitch"
+  },
+  {
+   "src": "gm_211.jpg",
+   "line": 5,
+   "move": "panR",
+   "in": "spin",
+   "word": "TELURNYA"
+  },
+  {
+   "src": "gm_153.jpg",
+   "line": 6,
+   "move": "tiltUp",
+   "in": "slice",
+   "layout": "split2",
+   "extra": [
+    "gm_141.jpg"
+   ]
+  },
+  {
+   "src": "gm_066.jpg",
+   "line": 7,
+   "move": "panL",
+   "in": "whipR"
+  },
+  {
+   "src": "gm_142.jpg",
+   "line": 8,
+   "move": "drift",
+   "in": "push"
+  },
+  {
+   "src": "gm_022.jpg",
+   "line": 8,
+   "move": "zoomIn",
+   "in": "dip",
+   "word": "REBAHAN"
+  },
+  {
+   "src": "gm_176.jpg",
+   "line": 9,
+   "move": "tiltUp",
+   "in": "leak"
+  },
+  {
+   "src": "gm_162.jpg",
+   "line": 9,
+   "move": "zoomOut",
+   "in": "iris",
+   "word": "LANGITNYA"
+  },
+  {
+   "src": "gm_043.jpg",
+   "line": 10,
+   "move": "zoomIn",
+   "in": "flash"
+  },
+  {
+   "src": "gm_207.jpg",
+   "line": 11,
+   "move": "ramp",
+   "in": "slice"
+  },
+  {
+   "src": "gm_106.jpg",
+   "line": 11,
+   "move": "panR",
+   "in": "whipL",
+   "word": "NGGAK"
+  },
+  {
+   "src": "gm_102.jpg",
+   "line": 12,
+   "move": "zoomOut",
+   "in": "drop",
+   "word": "LOKASINYA"
+  }
+ ],
+ "titleStyle": "slam",
+ "priceStyle": "ticket",
+ "look": {
+  "name": "lorong-hijau",
+  "font": "archivo",
+  "grade": "film",
+  "grain": 0.04,
+  "vignette": 0.2,
+  "shake": 0.15
+ },
+ "emph": [
+  "TANAMAN",
+  "SULAWESI",
+  "210",
+  "GUNUNGNYA",
+  "LUAS",
+  "ADEM",
+  "ANGET",
+  "KOLAM",
+  "PANCURAN",
+  "NGANTUK",
+  "REBAHAN",
+  "ORANYE",
+  "TERANG",
+  "HIJAU"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "TANAMAN",
+   "fx": "pulse"
+  },
+  {
+   "line": 3,
+   "word": "GUNUNGNYA",
+   "fx": "zoom"
+  },
+  {
+   "line": 7,
+   "word": "NGANTUK",
+   "fx": "shake"
+  },
+  {
+   "line": 9,
+   "word": "ORANYE",
+   "fx": "flash"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "stack"
+  },
+  {
+   "line": 2,
+   "style": "rambu"
+  },
+  {
+   "line": 3,
+   "style": "note"
+  },
+  {
+   "line": 4,
+   "style": "box"
+  },
+  {
+   "line": 5,
+   "style": "emph"
+  },
+  {
+   "line": 6,
+   "style": "karaoke"
+  },
+  {
+   "line": 7,
+   "style": "rambu"
+  },
+  {
+   "line": 8,
+   "style": "note"
+  },
+  {
+   "line": 9,
+   "style": "box"
+  },
+  {
+   "line": 10,
+   "style": "emph"
+  },
+  {
+   "line": 11,
+   "style": "karaoke"
+  },
+  {
+   "line": 12,
+   "style": "typeon"
+  }
+ ],
+ "music": {
+  "file": "musik/free-uplifting-music.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 12,
+  "word": "TAG"
+ },
+ "tier": "sedang"
+}
