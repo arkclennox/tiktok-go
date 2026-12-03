@@ -1,0 +1,232 @@
+{
+ "nama": "eBizz Hotel",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "Serba hijau",
+  "165 ribuan"
+ ],
+ "card": {
+  "photo": "gm_021.jpg",
+  "badge": "Bintang 2",
+  "name": "eBizz Hotel",
+  "chips": [
+   "Sarapan",
+   "View gunung"
+  ],
+  "notes": [],
+  "price": "165.384",
+  "priceNote": "per malam · tiket.com",
+  "button": "Pesan",
+  "from": [
+   1,
+   "SEMALAM"
+  ],
+  "toLineEnd": 1,
+  "countLabel": "MULAI",
+  "stub": "JEMBER"
+ },
+ "shots": [
+  {
+   "src": "gm_021.jpg",
+   "line": 1,
+   "move": "ramp",
+   "in": "cut"
+  },
+  {
+   "src": "gm_044.jpg",
+   "line": 1,
+   "move": "zoomOut",
+   "in": "push",
+   "word": "HIJAU"
+  },
+  {
+   "src": "gm_056.jpg",
+   "line": 2,
+   "move": "zoomIn",
+   "in": "drop",
+   "layout": "frame",
+   "label": "Jl. Kalimantan 4, Sumbersari"
+  },
+  {
+   "src": "gm_034.jpg",
+   "line": 3,
+   "move": "panR",
+   "in": "whipU"
+  },
+  {
+   "src": "gm_103.jpg",
+   "line": 3,
+   "move": "punch",
+   "in": "flash",
+   "word": "PRASMANANNYA"
+  },
+  {
+   "src": "gm_156.jpg",
+   "line": 4,
+   "move": "zoomIn",
+   "in": "slice"
+  },
+  {
+   "src": "gm_091.jpg",
+   "line": 4,
+   "move": "drift",
+   "in": "dip",
+   "word": "TERUS"
+  },
+  {
+   "src": "gm_191.jpg",
+   "line": 5,
+   "move": "panL",
+   "in": "whipR"
+  },
+  {
+   "src": "gm_096.jpg",
+   "line": 5,
+   "move": "tiltDown",
+   "in": "glitch",
+   "word": "GUNUNGNYA"
+  },
+  {
+   "src": "gm_029.jpg",
+   "line": 6,
+   "move": "zoomIn",
+   "in": "iris"
+  },
+  {
+   "src": "gm_074.jpg",
+   "line": 6,
+   "move": "punch",
+   "in": "leak",
+   "word": "KASUR"
+  },
+  {
+   "src": "gm_050.jpg",
+   "line": 7,
+   "move": "tiltUp",
+   "in": "zoom"
+  },
+  {
+   "src": "gm_066.jpg",
+   "line": 8,
+   "move": "zoomOut",
+   "in": "spin"
+  },
+  {
+   "src": "gm_080.jpg",
+   "line": 8,
+   "move": "zoomIn",
+   "in": "whipL",
+   "word": "HOTELNYA"
+  },
+  {
+   "src": "gm_140.jpg",
+   "line": 9,
+   "move": "drift",
+   "in": "push",
+   "layout": "split2",
+   "extra": [
+    "gm_006.jpg"
+   ]
+  },
+  {
+   "src": "gm_031.jpg",
+   "line": 10,
+   "move": "zoomIn",
+   "in": "drop"
+  }
+ ],
+ "titleStyle": "slam",
+ "priceStyle": "struk",
+ "look": {
+  "name": "serba-hijau",
+  "font": "archivo",
+  "grade": "warm",
+  "grain": 0.03,
+  "vignette": 0.2,
+  "shake": 0.1
+ },
+ "emph": [
+  "165",
+  "HIJAU",
+  "PRASMANANNYA",
+  "JENDELA",
+  "GUNUNGNYA",
+  "EMPUK",
+  "ADEM",
+  "NYALA",
+  "RUGI"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "HIJAU",
+   "fx": "zoom"
+  },
+  {
+   "line": 5,
+   "word": "GUNUNGNYA",
+   "fx": "flash"
+  },
+  {
+   "line": 8,
+   "word": "NYALA",
+   "fx": "pulse"
+  },
+  {
+   "line": 9,
+   "word": "RUGI",
+   "fx": "shake"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "karaoke"
+  },
+  {
+   "line": 2,
+   "style": "box"
+  },
+  {
+   "line": 3,
+   "style": "slam"
+  },
+  {
+   "line": 4,
+   "style": "typeon"
+  },
+  {
+   "line": 5,
+   "style": "emph"
+  },
+  {
+   "line": 6,
+   "style": "stack"
+  },
+  {
+   "line": 7,
+   "style": "karaoke"
+  },
+  {
+   "line": 8,
+   "style": "slam"
+  },
+  {
+   "line": 9,
+   "style": "box"
+  },
+  {
+   "line": 10,
+   "style": "typeon"
+  }
+ ],
+ "music": {
+  "file": "musik/catchy-fun-guitar-beat.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 10,
+  "word": "LOKASI"
+ },
+ "tier": "murah"
+}

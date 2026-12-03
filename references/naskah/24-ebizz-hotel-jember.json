@@ -1,0 +1,33 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "seratus enam puluh lima ribuan": "165 RIBUAN",
+  "jember": "JEMBER",
+  "i bis": "EBIZZ"
+ },
+ "lines": [
+  "Seratus enam puluh lima ribuan semalam, aku dapet hotel serba hijau kayak gini.",
+  "Namanya i bis Hotel Jember, ada di Jalan Kalimantan.",
+  "Pagi-pagi aku turun, eh sarapan prasmanannya udah siap.",
+  "Aku ambil mi goreng sama kerupuk, terus makan dekat jendela.",
+  "Abis itu aku naik ke lantai atas, gunungnya kelihatan jelas banget.",
+  "Masuk kamar, aku langsung lompat ke kasur, empuk banget.",
+  "Gordennya hijau juga, jadi cahayanya adem banget di mata.",
+  "Malamnya lampu hijaunya nyala, hotelnya gampang banget dicari.",
+  "Murah, bersih, gunungnya dapet, aku sih nggak rugi.",
+  "Simpan dulu videonya, terus mampir lewat tag lokasi di sini."
+ ]
+}
