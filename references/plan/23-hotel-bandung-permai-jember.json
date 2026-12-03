@@ -1,0 +1,257 @@
+{
+ "nama": "Hotel Bandung Permai",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "Kolam segede ini",
+  "223 ribuan"
+ ],
+ "card": {
+  "photo": "gm_016.jpg",
+  "badge": "Bintang 3",
+  "name": "Bandung Permai",
+  "chips": [
+   "Kolam renang",
+   "Depan mall"
+  ],
+  "notes": [],
+  "price": "223.999",
+  "priceNote": "per malam · situs OYO",
+  "button": "Pesan",
+  "from": [
+   2,
+   "SEMALAM"
+  ],
+  "toLineEnd": 2,
+  "countLabel": "MULAI",
+  "stub": "JEMBER"
+ },
+ "shots": [
+  {
+   "src": "gm_064.jpg",
+   "line": 1,
+   "move": "roll",
+   "in": "cut"
+  },
+  {
+   "src": "gm_018.jpg",
+   "line": 1,
+   "move": "zoomOut",
+   "in": "whipD",
+   "word": "KOLAM"
+  },
+  {
+   "src": "gm_103.jpg",
+   "line": 2,
+   "move": "zoomIn",
+   "in": "drop",
+   "layout": "frame",
+   "label": "Jl. Hayam Wuruk 38, Kaliwates"
+  },
+  {
+   "src": "gm_032.jpg",
+   "line": 2,
+   "move": "panR",
+   "in": "dip",
+   "word": "SEMALAM"
+  },
+  {
+   "src": "gm_044.jpg",
+   "line": 3,
+   "move": "tiltUp",
+   "in": "zoom"
+  },
+  {
+   "src": "gm_026.jpg",
+   "line": 3,
+   "move": "drift",
+   "in": "flash",
+   "word": "POHON"
+  },
+  {
+   "src": "gm_125.jpg",
+   "line": 4,
+   "move": "punch",
+   "in": "slice"
+  },
+  {
+   "src": "gm_093.jpg",
+   "line": 5,
+   "move": "panL",
+   "in": "push"
+  },
+  {
+   "src": "gm_040.jpg",
+   "line": 5,
+   "move": "zoomOut",
+   "in": "leak",
+   "word": "RASANYA"
+  },
+  {
+   "src": "gm_061.jpg",
+   "line": 6,
+   "move": "zoomIn",
+   "in": "iris"
+  },
+  {
+   "src": "gm_057.jpg",
+   "line": 6,
+   "move": "drift",
+   "in": "spin",
+   "word": "JADI"
+  },
+  {
+   "src": "gm_121.jpg",
+   "line": 7,
+   "move": "zoomIn",
+   "in": "whipL"
+  },
+  {
+   "src": "gm_016.jpg",
+   "line": 7,
+   "move": "panR",
+   "in": "glitch",
+   "word": "GUNUNGNYA"
+  },
+  {
+   "src": "gm_070.jpg",
+   "line": 8,
+   "move": "zoomOut",
+   "in": "dip"
+  },
+  {
+   "src": "gm_020.jpg",
+   "line": 8,
+   "move": "drift",
+   "in": "push",
+   "word": "LANGITNYA"
+  },
+  {
+   "src": "gm_033.jpg",
+   "line": 9,
+   "move": "zoomIn",
+   "in": "whipR"
+  },
+  {
+   "src": "gm_072.jpg",
+   "line": 9,
+   "move": "tiltUp",
+   "in": "flash",
+   "word": "MALL"
+  },
+  {
+   "src": "gm_031.jpg",
+   "line": 10,
+   "move": "zoomOut",
+   "in": "zoom"
+  },
+  {
+   "src": "gm_077.jpg",
+   "line": 11,
+   "move": "zoomIn",
+   "in": "drop",
+   "layout": "split2",
+   "extra": [
+    "gm_060.jpg"
+   ]
+  }
+ ],
+ "titleStyle": "mask",
+ "priceStyle": "card",
+ "look": {
+  "name": "kolam-gunung",
+  "font": "anton",
+  "grade": "film",
+  "grain": 0.04,
+  "vignette": 0.22,
+  "shake": 0.1
+ },
+ "emph": [
+  "SEGEDE",
+  "223",
+  "BIRU",
+  "SOTO",
+  "LEGA",
+  "BERENDAM",
+  "GUNUNGNYA",
+  "ORANYE",
+  "MALL",
+  "SENANG"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "SEGEDE",
+   "fx": "zoom"
+  },
+  {
+   "line": 3,
+   "word": "NYEBUR",
+   "fx": "shake"
+  },
+  {
+   "line": 7,
+   "word": "GUNUNGNYA",
+   "fx": "flash"
+  },
+  {
+   "line": 9,
+   "word": "MALL",
+   "fx": "pulse"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "note"
+  },
+  {
+   "line": 2,
+   "style": "box"
+  },
+  {
+   "line": 3,
+   "style": "emph"
+  },
+  {
+   "line": 4,
+   "style": "karaoke"
+  },
+  {
+   "line": 5,
+   "style": "typeon"
+  },
+  {
+   "line": 6,
+   "style": "rambu"
+  },
+  {
+   "line": 7,
+   "style": "emph"
+  },
+  {
+   "line": 8,
+   "style": "note"
+  },
+  {
+   "line": 9,
+   "style": "box"
+  },
+  {
+   "line": 10,
+   "style": "karaoke"
+  },
+  {
+   "line": 11,
+   "style": "typeon"
+  }
+ ],
+ "music": {
+  "file": "musik/blue-sky.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 11,
+  "word": "LOKASINYA"
+ },
+ "tier": "sedang"
+}

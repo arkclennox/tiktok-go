@@ -1,0 +1,33 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "dua ratus dua puluh tiga ribuan": "223 RIBUAN",
+  "jember": "JEMBER"
+ },
+ "lines": [
+  "Pagi-pagi aku keluar kamar, eh kolam segede ini udah nungguin di bawah.",
+  "Namanya Hotel Bandung Permai Jember, semalam mulai dua ratus dua puluh tiga ribuan aja.",
+  "Aku langsung nyebur, airnya biru, pohon cemaranya tinggi banget.",
+  "Abis berenang perut laper, aku sarapan soto sama pepaya dulu.",
+  "Balik ke kamar, kasurnya lega, rasanya pengen tiduran lagi.",
+  "Kamar mandinya ada bak rendamnya, jadi aku berendam bentar deh.",
+  "Siangnya aku naik ke atas, gunungnya kelihatan jelas di belakang hotel.",
+  "Sore-sore aku balik ke kolam, langitnya mulai oranye.",
+  "Malamnya tinggal nyebrang jalan, mall sama bioskop ada di depan hotel.",
+  "Mau santai atau jalan-jalan, dua-duanya dapet, aku sih senang.",
+  "Pengen ngerasain juga? Lokasinya udah aku pasang di tag ya."
+ ]
+}
