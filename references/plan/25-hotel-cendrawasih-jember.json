@@ -1,0 +1,234 @@
+{
+ "nama": "Hotel Cendrawasih",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "Cuma 90 ribuan",
+  "Taman gajah"
+ ],
+ "card": {
+  "photo": "gm_005.jpg",
+  "badge": "Bintang 1",
+  "name": "Hotel Cendrawasih",
+  "chips": [
+   "Taman tropis",
+   "Patung gajah"
+  ],
+  "notes": [],
+  "price": "91.468",
+  "priceNote": "per malam · tiket.com",
+  "button": "Pesan",
+  "from": [
+   1,
+   "SEMALAM"
+  ],
+  "toLineEnd": 1,
+  "countLabel": "MULAI",
+  "stub": "JEMBER"
+ },
+ "shots": [
+  {
+   "src": "gm_005.jpg",
+   "line": 1,
+   "move": "dolly3d",
+   "in": "cut"
+  },
+  {
+   "src": "gm_093.jpg",
+   "line": 1,
+   "move": "zoomOut",
+   "in": "spin",
+   "word": "RESORT"
+  },
+  {
+   "src": "gm_071.jpg",
+   "line": 2,
+   "move": "zoomIn",
+   "in": "drop",
+   "layout": "frame",
+   "label": "Jl. Cendrawasih 22, Patrang"
+  },
+  {
+   "src": "gm_203.jpg",
+   "line": 3,
+   "move": "panR",
+   "in": "whipU"
+  },
+  {
+   "src": "gm_105.jpg",
+   "line": 3,
+   "move": "punch",
+   "in": "flash",
+   "word": "GAJAH"
+  },
+  {
+   "src": "gm_043.jpg",
+   "line": 4,
+   "move": "panL",
+   "in": "whipR"
+  },
+  {
+   "src": "gm_198.jpg",
+   "line": 4,
+   "move": "tiltUp",
+   "in": "glitch",
+   "word": "PALEM"
+  },
+  {
+   "src": "gm_175.jpg",
+   "line": 5,
+   "move": "drift",
+   "in": "iris"
+  },
+  {
+   "src": "gm_044.jpg",
+   "line": 6,
+   "move": "zoomIn",
+   "in": "dip",
+   "layout": "split2",
+   "extra": [
+    "gm_147.jpg"
+   ]
+  },
+  {
+   "src": "gm_132.jpg",
+   "line": 6,
+   "move": "punch",
+   "in": "leak",
+   "word": "KASURNYA"
+  },
+  {
+   "src": "gm_018.jpg",
+   "line": 7,
+   "move": "tiltUp",
+   "in": "zoom"
+  },
+  {
+   "src": "gm_083.jpg",
+   "line": 8,
+   "move": "drift",
+   "in": "push",
+   "layout": "split2",
+   "extra": [
+    "gm_087.jpg"
+   ]
+  },
+  {
+   "src": "gm_199.jpg",
+   "line": 9,
+   "move": "zoomOut",
+   "in": "whipL"
+  },
+  {
+   "src": "gm_177.jpg",
+   "line": 9,
+   "move": "zoomIn",
+   "in": "slice",
+   "word": "TAMAN",
+   "layout": "split3",
+   "extra": [
+    "gm_115.jpg",
+    "gm_062.jpg"
+   ]
+  },
+  {
+   "src": "gm_205.jpg",
+   "line": 10,
+   "move": "zoomOut",
+   "in": "drop"
+  }
+ ],
+ "titleStyle": "type",
+ "priceStyle": "sticker",
+ "look": {
+  "name": "taman-gajah",
+  "font": "fraunces",
+  "grade": "cool",
+  "grain": 0.03,
+  "vignette": 0.2,
+  "shake": 0.1
+ },
+ "emph": [
+  "90",
+  "RESORT",
+  "GAJAH",
+  "PALEM",
+  "SEPOI-SEPOI",
+  "RAPI",
+  "DUA",
+  "LIBURAN",
+  "NOLAK"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "RESORT",
+   "fx": "zoom"
+  },
+  {
+   "line": 3,
+   "word": "GAJAH",
+   "fx": "flash"
+  },
+  {
+   "line": 8,
+   "word": "LIBURAN",
+   "fx": "pulse"
+  },
+  {
+   "line": 9,
+   "word": "NOLAK",
+   "fx": "shake"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "emph"
+  },
+  {
+   "line": 2,
+   "style": "rambu"
+  },
+  {
+   "line": 3,
+   "style": "slam"
+  },
+  {
+   "line": 4,
+   "style": "note"
+  },
+  {
+   "line": 5,
+   "style": "stack"
+  },
+  {
+   "line": 6,
+   "style": "typeon"
+  },
+  {
+   "line": 7,
+   "style": "emph"
+  },
+  {
+   "line": 8,
+   "style": "note"
+  },
+  {
+   "line": 9,
+   "style": "slam"
+  },
+  {
+   "line": 10,
+   "style": "typeon"
+  }
+ ],
+ "music": {
+  "file": "musik/summer-guitar-hip-hop-beat.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 10,
+  "word": "LOKASINYA"
+ },
+ "tier": "murah"
+}

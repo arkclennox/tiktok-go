@@ -1,0 +1,32 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "sembilan puluh ribuan": "90 RIBUAN",
+  "jember": "JEMBER"
+ },
+ "lines": [
+  "Sembilan puluh ribuan semalam, tapi halamannya berasa resort, serius.",
+  "Ini Hotel Cendrawasih, pas di Jalan Cendrawasih, Jember.",
+  "Keluar kamar, eh ada patung gajah nongkrong di taman.",
+  "Aku jalan pagi aja, lewat palem yang tinggi-tinggi gitu.",
+  "Anginnya sepoi-sepoi, jadi males balik ke kamar.",
+  "Kamarnya sih sederhana, tapi kasurnya bersih dan rapi.",
+  "Mau bawa keluarga? Ada yang bentuknya rumah dua lantai lho.",
+  "Abis asar aku selonjoran di rumput, liatin taman, berasa liburan.",
+  "Harga segini dapet taman seluas ini, siapa yang nolak coba?",
+  "Kalau penasaran, cek aja tag lokasinya, terus mampir."
+ ]
+}
