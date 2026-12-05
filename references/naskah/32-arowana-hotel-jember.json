@@ -1,0 +1,33 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "seratus tiga puluh ribuan": "130 RIBUAN",
+  "jam satu siang": "JAM 13"
+ },
+ "lines": [
+  "Seratus tiga puluh ribuan semalam, mobilku bisa berhenti pas di depan pintu kamar.",
+  "Namanya Arowana Hotel, di Jalan Arowana, Kebon Agung, Kaliwates.",
+  "Masuk dari gerbangnya, pohon palemnya tinggi-tinggi banget.",
+  "Jam satu siang aku udah bisa masuk, halamannya luas, adem banget.",
+  "Kasurnya rapi, di atasnya ada hiasan bunga merah, lucu deh.",
+  "Kalau datang berdua sama teman, ada juga kamar yang kasurnya dua.",
+  "Sore-sore aku keliling sebentar, jalannya lebar, pohonnya rindang.",
+  "Terus aku duduk di taman, rumputnya hijau, ada meja batu juga.",
+  "Pas lewat dinding tanaman yang menjuntai, seger banget lihatnya.",
+  "Malamnya lampu-lampu nyala di depan kamar, suasananya tenang.",
+  "Mau nginep di sini juga? Tag lokasinya aku pasang di video ini ya."
+ ]
+}

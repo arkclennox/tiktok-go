@@ -1,0 +1,217 @@
+{
+ "nama": "Arowana Hotel",
+ "bahan": "../bahan-gmaps",
+ "tier": "murah",
+ "title": [
+  "130 ribuan",
+  "Mobil di pintu"
+ ],
+ "titleStyle": "type",
+ "priceStyle": "count",
+ "card": {
+  "photo": "gm_095.jpg",
+  "badge": "Kaliwates",
+  "name": "Arowana Hotel",
+  "chips": [
+   "Parkir depan kamar",
+   "Taman"
+  ],
+  "notes": [],
+  "price": "131.208",
+  "priceNote": "per malam · tiket.com",
+  "button": "Pesan",
+  "from": [
+   1,
+   "SEMALAM"
+  ],
+  "toLineEnd": 1,
+  "countLabel": "MULAI",
+  "stub": "JEMBER"
+ },
+ "look": {
+  "name": "palem-sore",
+  "font": "archivo",
+  "grade": "punchy",
+  "grain": 0.03,
+  "vignette": 0.25,
+  "shake": 0.18
+ },
+ "shots": [
+  {
+   "src": "gm_076.jpg",
+   "line": 1,
+   "move": "ramp",
+   "in": "cut"
+  },
+  {
+   "src": "gm_061n.jpg",
+   "line": 1,
+   "word": "BERHENTI",
+   "move": "panL",
+   "in": "whipR"
+  },
+  {
+   "src": "gm_005.jpg",
+   "line": 2,
+   "layout": "frame",
+   "move": "zoomOut",
+   "in": "slice",
+   "label": "Jl. Arowana 73, Kaliwates"
+  },
+  {
+   "src": "gm_088.jpg",
+   "line": 3,
+   "layout": "split2",
+   "extra": [
+    "gm_091.jpg"
+   ],
+   "move": "zoomIn",
+   "in": "leak"
+  },
+  {
+   "src": "gm_007.jpg",
+   "line": 4,
+   "move": "panR",
+   "in": "push"
+  },
+  {
+   "src": "gm_095.jpg",
+   "line": 5,
+   "layout": "frame",
+   "move": "drift",
+   "in": "iris"
+  },
+  {
+   "src": "gm_032.jpg",
+   "line": 6,
+   "move": "tiltDown",
+   "in": "glitch"
+  },
+  {
+   "src": "gm_062n.jpg",
+   "line": 7,
+   "move": "panL",
+   "in": "dip"
+  },
+  {
+   "src": "gm_026.jpg",
+   "line": 8,
+   "move": "tiltUp",
+   "in": "whipU"
+  },
+  {
+   "src": "gm_027n.jpg",
+   "line": 8,
+   "word": "MEJA",
+   "move": "panR",
+   "in": "spin"
+  },
+  {
+   "src": "gm_029.jpg",
+   "line": 9,
+   "move": "zoomIn",
+   "in": "cut"
+  },
+  {
+   "src": "gm_063.jpg",
+   "line": 10,
+   "move": "drift",
+   "in": "dip"
+  },
+  {
+   "src": "gm_046n.jpg",
+   "line": 11,
+   "move": "zoomOut",
+   "in": "push"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "karaoke"
+  },
+  {
+   "line": 2,
+   "style": "rambu"
+  },
+  {
+   "line": 3,
+   "style": "box"
+  },
+  {
+   "line": 4,
+   "style": "karaoke"
+  },
+  {
+   "line": 5,
+   "style": "stack"
+  },
+  {
+   "line": 6,
+   "style": "note"
+  },
+  {
+   "line": 7,
+   "style": "typeon"
+  },
+  {
+   "line": 8,
+   "style": "emph"
+  },
+  {
+   "line": 9,
+   "style": "stack"
+  },
+  {
+   "line": 10,
+   "style": "rambu"
+  },
+  {
+   "line": 11,
+   "style": "note"
+  }
+ ],
+ "emph": [
+  "130",
+  "PINTU",
+  "AROWANA",
+  "PALEMNYA",
+  "LUAS",
+  "BUNGA",
+  "DUA",
+  "RINDANG",
+  "TAMAN",
+  "SEGER",
+  "TENANG"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "BERHENTI",
+   "fx": "zoom"
+  },
+  {
+   "line": 5,
+   "word": "BUNGA",
+   "fx": "pulse"
+  },
+  {
+   "line": 8,
+   "word": "TAMAN",
+   "fx": "flash"
+  },
+  {
+   "line": 10,
+   "word": "NYALA",
+   "fx": "shake"
+  }
+ ],
+ "music": {
+  "file": "musik/a-ukulele-tune.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 11,
+  "word": "LOKASINYA"
+ }
+}
