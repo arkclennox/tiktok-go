@@ -1,0 +1,34 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "seratus dua puluh delapan ribuan": "128 RIBUAN",
+  "Hotel dan Resor": "HOTEL & RESORT"
+ },
+ "lines": [
+  "Cuma seratus dua puluh delapan ribuan semalam, aku nginep di tempat serasa resor.",
+  "Ini Mulyanus Hotel dan Resor, di Jalan Prambanan, Pakusari.",
+  "Masuk kamar, kasurnya lembut, dindingnya ada lukisan daun pisang.",
+  "Di depan kasur ada bangku rotan sama karpet bulat, lucu banget.",
+  "Kamar mandinya juga cantik, bak mandinya ditaburi kelopak bunga.",
+  "Dinding lorongnya dihias anyaman rotan, aku foto-foto dulu deh.",
+  "Keluar ke halaman, jalannya teduh, tanaman gantungnya rimbun.",
+  "Terus aku rebahan bentar di ayunan jaring dekat taman.",
+  "Lapar, aku makan di restonya, kursinya rotan semua.",
+  "Aku pesan gorengan, cocol sambal, enak kok.",
+  "Malamnya lampu gantung di halaman nyala semua, aku betah duduk di luar.",
+  "Biar nggak lupa, pin tempatnya ada di video ini, ketuk aja ya."
+ ]
+}
