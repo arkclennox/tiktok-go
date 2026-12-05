@@ -1,0 +1,34 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "seratus enam puluh ribu": "160 RIBU",
+  "gaden viu": "GARDEN VIEW",
+  "jember": "JEMBER"
+ },
+ "lines": [
+  "Seratus enam puluh ribu semalam, kamarku kali ini modern banget.",
+  "Namanya Gaden Viu, di Jalan Pajajaran, Kebonsari.",
+  "Baru buka pintu, eh ada dapur kecil lengkap sama kulkasnya.",
+  "Aku selonjoran dulu di sofa panjangnya, enak banget.",
+  "Kasurnya putih bersih, langsung pengen rebahan nih.",
+  "Mandinya juga nyaman, kamar mandinya bersih dan rapi.",
+  "Keluar kamar, lorongnya adem, banyak tanaman di pinggirnya.",
+  "Aku ikutin papan petunjuk ke kafe sama lobi.",
+  "Sore-sore aku jalan di halaman, gedungnya keren, motifnya kotak-kotak.",
+  "Malamnya lampu gedung nyala, suasananya jadi hangat.",
+  "Lokasinya udah aku tandain di sini, tinggal klik terus mampir aja."
+ ]
+}

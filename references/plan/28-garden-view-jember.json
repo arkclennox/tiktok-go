@@ -1,0 +1,247 @@
+{
+ "nama": "Garden View",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "160 ribu",
+  "Kamar modern"
+ ],
+ "card": {
+  "photo": "gm_038.jpg",
+  "badge": "Kebonsari",
+  "name": "Garden View",
+  "chips": [
+   "Dapur kecil",
+   "Kafe"
+  ],
+  "notes": [],
+  "price": "160.016",
+  "priceNote": "per malam · Agoda",
+  "button": "Pesan",
+  "from": [
+   1,
+   "SEMALAM"
+  ],
+  "toLineEnd": 1,
+  "countLabel": "MULAI",
+  "stub": "JEMBER",
+  "items": [
+   [
+    "Kamar 1 malam",
+    "160.016"
+   ],
+   [
+    "Dapur kecil",
+    "✓"
+   ],
+   [
+    "Kulkas",
+    "✓"
+   ]
+  ],
+  "stamp": "JEMBER"
+ },
+ "shots": [
+  {
+   "src": "gm_038.jpg",
+   "line": 1,
+   "move": "dolly3d",
+   "in": "cut"
+  },
+  {
+   "src": "gm_141.jpg",
+   "line": 2,
+   "move": "zoomIn",
+   "in": "dip",
+   "layout": "frame",
+   "label": "Jl. Pajajaran 5, Kebonsari"
+  },
+  {
+   "src": "gm_040.jpg",
+   "line": 3,
+   "move": "panR",
+   "in": "whipL"
+  },
+  {
+   "src": "gm_010.jpg",
+   "line": 3,
+   "move": "punch",
+   "in": "zoom",
+   "punch": [
+    3,
+    "DAPUR"
+   ],
+   "word": "DAPUR"
+  },
+  {
+   "src": "gm_039.jpg",
+   "line": 4,
+   "move": "zoomOut",
+   "in": "leak"
+  },
+  {
+   "src": "gm_052.jpg",
+   "line": 5,
+   "move": "tiltDown",
+   "in": "iris",
+   "layout": "split2",
+   "extra": [
+    "gm_030.jpg"
+   ]
+  },
+  {
+   "src": "gm_029.jpg",
+   "line": 6,
+   "move": "zoomIn",
+   "in": "glitch"
+  },
+  {
+   "src": "gm_035.jpg",
+   "line": 7,
+   "move": "panL",
+   "in": "slice"
+  },
+  {
+   "src": "gm_045.jpg",
+   "line": 7,
+   "move": "tiltUp",
+   "in": "flash",
+   "word": "TANAMAN"
+  },
+  {
+   "src": "gm_015.jpg",
+   "line": 8,
+   "move": "zoomOut",
+   "in": "spin"
+  },
+  {
+   "src": "gm_145.jpg",
+   "line": 9,
+   "move": "panR",
+   "in": "whipU"
+  },
+  {
+   "src": "gm_046.jpg",
+   "line": 9,
+   "move": "zoomIn",
+   "in": "dip",
+   "word": "KEREN"
+  },
+  {
+   "src": "gm_152.jpg",
+   "line": 10,
+   "move": "tiltUp",
+   "in": "drop",
+   "layout": "split2",
+   "extra": [
+    "gm_151.jpg"
+   ]
+  },
+  {
+   "src": "gm_036.jpg",
+   "line": 11,
+   "move": "zoomIn",
+   "in": "push"
+  }
+ ],
+ "titleStyle": "mask",
+ "priceStyle": "struk",
+ "look": {
+  "name": "kotak-modern",
+  "font": "archivo",
+  "grade": "punchy",
+  "grain": 0.03,
+  "vignette": 0.2,
+  "shake": 0.18
+ },
+ "emph": [
+  "160",
+  "MODERN",
+  "GARDEN",
+  "DAPUR",
+  "SOFA",
+  "BERSIH",
+  "RAPI",
+  "TANAMAN",
+  "KAFE",
+  "KOTAK-KOTAK",
+  "HANGAT"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "MODERN",
+   "fx": "zoom"
+  },
+  {
+   "line": 3,
+   "word": "DAPUR",
+   "fx": "pulse"
+  },
+  {
+   "line": 9,
+   "word": "KOTAK-KOTAK",
+   "fx": "flash"
+  },
+  {
+   "line": 10,
+   "word": "HANGAT",
+   "fx": "shake"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "slam"
+  },
+  {
+   "line": 2,
+   "style": "note"
+  },
+  {
+   "line": 3,
+   "style": "box"
+  },
+  {
+   "line": 4,
+   "style": "stack"
+  },
+  {
+   "line": 5,
+   "style": "typeon"
+  },
+  {
+   "line": 6,
+   "style": "slam"
+  },
+  {
+   "line": 7,
+   "style": "emph"
+  },
+  {
+   "line": 8,
+   "style": "stack"
+  },
+  {
+   "line": 9,
+   "style": "note"
+  },
+  {
+   "line": 10,
+   "style": "box"
+  },
+  {
+   "line": 11,
+   "style": "typeon"
+  }
+ ],
+ "music": {
+  "file": "musik/rabbit-bop.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 11,
+  "word": "LOKASINYA"
+ },
+ "receiptNote": "per malam · Agoda",
+ "tier": "murah"
+}
