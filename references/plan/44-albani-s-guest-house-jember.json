@@ -1,0 +1,224 @@
+{
+ "nama": "Albani's Guest House",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "Nginep di",
+  "rumah tanaman"
+ ],
+ "card": {
+  "photo": "gm_033.jpg",
+  "badge": "Sumbersari",
+  "name": "Albani's",
+  "chips": [
+   "Atrium tanaman",
+   "Ruang tamu"
+  ],
+  "notes": [],
+  "price": "251.432",
+  "priceNote": "per malam · Traveloka",
+  "button": "Pesan",
+  "from": [
+   3,
+   "RIBUAN"
+  ],
+  "toLineEnd": 3,
+  "countLabel": "MULAI",
+  "stub": "JEMBER"
+ },
+ "shots": [
+  {
+   "src": "gm_037.jpg",
+   "line": 1,
+   "move": "roll",
+   "in": "cut"
+  },
+  {
+   "src": "gm_014.jpg",
+   "line": 2,
+   "move": "zoomOut",
+   "in": "iris",
+   "layout": "frame",
+   "label": "Jl. Sumatra 135a, Sumbersari"
+  },
+  {
+   "src": "gm_033.jpg",
+   "line": 3,
+   "move": "zoomIn",
+   "in": "dip"
+  },
+  {
+   "src": "gm_030.jpg",
+   "line": 4,
+   "move": "drift",
+   "in": "glitch",
+   "layout": "split2",
+   "extra": [
+    "gm_046.jpg"
+   ]
+  },
+  {
+   "src": "gm_038.jpg",
+   "line": 5,
+   "move": "panR",
+   "in": "leak"
+  },
+  {
+   "src": "gm_064.jpg",
+   "line": 5,
+   "move": "zoomIn",
+   "in": "drop",
+   "word": "SOFA"
+  },
+  {
+   "src": "gm_045.jpg",
+   "line": 6,
+   "move": "tiltUp",
+   "in": "zoom"
+  },
+  {
+   "src": "gm_031.jpg",
+   "line": 7,
+   "move": "zoomOut",
+   "in": "slice"
+  },
+  {
+   "src": "gm_015.jpg",
+   "line": 8,
+   "move": "panL",
+   "in": "flash"
+  },
+  {
+   "src": "gm_039.jpg",
+   "line": 9,
+   "move": "tiltDown",
+   "in": "whipL"
+  },
+  {
+   "src": "gm_054.jpg",
+   "line": 9,
+   "move": "zoomIn",
+   "in": "spin",
+   "word": "HIJAU"
+  },
+  {
+   "src": "gm_110.jpg",
+   "line": 10,
+   "move": "tiltUp",
+   "in": "whipR"
+  },
+  {
+   "src": "gm_063.jpg",
+   "line": 11,
+   "move": "panR",
+   "in": "leak"
+  },
+  {
+   "src": "gm_012n.jpg",
+   "line": 11,
+   "move": "zoomOut",
+   "in": "push",
+   "layout": "frame",
+   "word": "KETUK"
+  }
+ ],
+ "titleStyle": "slam",
+ "priceStyle": "ticket",
+ "look": {
+  "name": "rumah-tanaman",
+  "font": "archivo",
+  "grade": "film",
+  "grain": 0.04,
+  "vignette": 0.18,
+  "shake": 0.1
+ },
+ "emph": [
+  "TANAMAN",
+  "ALBANI'S",
+  "250",
+  "BATA",
+  "SOFA",
+  "ROSTER",
+  "TEGEL",
+  "MERAH",
+  "HIJAU",
+  "MONSTERA",
+  "NAMANYA"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "MENJUNTAI",
+   "fx": "zoom"
+  },
+  {
+   "line": 4,
+   "word": "BATA",
+   "fx": "flash"
+  },
+  {
+   "line": 7,
+   "word": "CANTIK",
+   "fx": "pulse"
+  },
+  {
+   "line": 9,
+   "word": "HIJAU",
+   "fx": "shake"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "stack"
+  },
+  {
+   "line": 2,
+   "style": "typeon"
+  },
+  {
+   "line": 3,
+   "style": "slam"
+  },
+  {
+   "line": 4,
+   "style": "box"
+  },
+  {
+   "line": 5,
+   "style": "stack"
+  },
+  {
+   "line": 6,
+   "style": "box"
+  },
+  {
+   "line": 7,
+   "style": "stack"
+  },
+  {
+   "line": 8,
+   "style": "typeon"
+  },
+  {
+   "line": 9,
+   "style": "karaoke"
+  },
+  {
+   "line": 10,
+   "style": "box"
+  },
+  {
+   "line": 11,
+   "style": "typeon"
+  }
+ ],
+ "music": {
+  "file": "musik/free-uplifting-music.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 11,
+  "word": "NAMANYA"
+ },
+ "tier": "sedang"
+}

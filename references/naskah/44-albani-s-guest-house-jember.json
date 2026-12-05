@@ -1,0 +1,33 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "dua ratus lima puluh ribuan": "250 RIBUAN",
+  "albanis": "ALBANI'S"
+ },
+ "lines": [
+  "Begitu masuk, aku langsung disambut tanaman yang menjuntai dari atas.",
+  "Ini Albanis, di Jalan Sumatra, Sumbersari.",
+  "Kamarku dua ratus lima puluh ribuan semalam, dibagi berdua jadi ringan banget.",
+  "Kamar sebelah dindingnya bata merah, hangat nih.",
+  "Turun ke bawah, ruang tamunya penuh sofa kulit, betah deh.",
+  "Dindingnya dari roster berlubang, kursi bulat berjajar di depannya.",
+  "Lantainya tegel motif jadul, cantik buat difoto.",
+  "Menjelang sore, aku leyeh-leyeh di kursi merah dekat pot, santai aja.",
+  "Naik tangga, lorongnya diapit tanaman gantung, hijau di mana-mana.",
+  "Pojoknya juga ada pot monstera besar, berasa di rumah sendiri.",
+  "Pengin ngerasain juga? Ketuk namanya, ya."
+ ]
+}
