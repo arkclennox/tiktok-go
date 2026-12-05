@@ -9,7 +9,7 @@ const FONTS: [string, string, string][] = [["Montserrat", "fonts/Montserrat.ttf"
   // huruf utama pilihan look.font (berkas satu ketebalan didaftarkan 100–900 agar tidak dipalsukan tebalnya)
   ["Anton", "fonts/Anton.ttf", "100 900"], ["ArchivoBlack", "fonts/ArchivoBlack.ttf", "100 900"], ["Fraunces", "fonts/Fraunces.ttf", "100 900"]];
 const PromoWithFonts: React.FC = () => {
-  const [handle] = useState(() => delayRender("font"));
+  const [handle] = useState(() => delayRender("font", { timeoutInMilliseconds: 60000, retries: 3 }));
   const [ready, setReady] = useState(false);
   useEffect(() => {
     const one = (f: FontFace) => Promise.race([f.load().then((x) => { document.fonts.add(x); }), new Promise((r) => setTimeout(r, 20000))]).catch(() => {});

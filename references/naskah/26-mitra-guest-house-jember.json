@@ -1,0 +1,34 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "seratus dua puluh ribu": "120 RIBU",
+  "mitra ges haus": "MITRA GUEST HOUSE",
+  "jember": "JEMBER"
+ },
+ "lines": [
+  "Seratus dua puluh ribu semalam, tempatku nginep kali ini adem banget.",
+  "Namanya Mitra Ges Haus, di Jalan Majapahit, Kaliwates.",
+  "Pagi-pagi aku naik ke teras atas, gunungnya langsung kelihatan.",
+  "Aku duduk ngopi di bawah tanaman yang merambat.",
+  "Daunnya rimbun banget, jadi panasnya nggak kerasa.",
+  "Turun ke lobi, dindingnya batu semua, jadi berasa sejuk.",
+  "Kamarku bersih, kasurnya dua, pas banget buat berdua.",
+  "Ada juga kamar yang temboknya bergambar menara Eiffel.",
+  "Sorenya aku balik ke teras, nikmatin langit sore di atas gunung.",
+  "Buat harga segitu, aku puas banget nginep di sini.",
+  "Aku taruh tag lokasinya di sini ya, langsung mampir aja."
+ ]
+}

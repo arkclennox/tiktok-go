@@ -1,0 +1,239 @@
+{
+ "nama": "Mitra Guest House",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "120 ribu",
+  "Teras adem"
+ ],
+ "card": {
+  "photo": "gm_025.jpg",
+  "badge": "Kaliwates",
+  "name": "Mitra Guest House",
+  "chips": [
+   "Teras atas",
+   "View gunung"
+  ],
+  "notes": [],
+  "price": "120.000",
+  "priceNote": "per malam · Traveloka",
+  "button": "Pesan",
+  "from": [
+   1,
+   "SEMALAM"
+  ],
+  "toLineEnd": 1,
+  "countLabel": "MULAI",
+  "stub": "JEMBER"
+ },
+ "shots": [
+  {
+   "src": "gm_025.jpg",
+   "line": 1,
+   "move": "roll",
+   "in": "cut"
+  },
+  {
+   "src": "gm_011.jpg",
+   "line": 1,
+   "move": "zoomOut",
+   "in": "leak",
+   "word": "TEMPATKU"
+  },
+  {
+   "src": "gm_035.jpg",
+   "line": 2,
+   "move": "zoomIn",
+   "in": "spin",
+   "layout": "frame",
+   "label": "Jl. Majapahit, Kaliwates"
+  },
+  {
+   "src": "gm_058.jpg",
+   "line": 3,
+   "move": "panR",
+   "in": "dip"
+  },
+  {
+   "src": "gm_157.jpg",
+   "line": 3,
+   "move": "punch",
+   "in": "zoom",
+   "word": "GUNUNGNYA"
+  },
+  {
+   "src": "gm_071.jpg",
+   "line": 4,
+   "move": "zoomIn",
+   "in": "whipL"
+  },
+  {
+   "src": "gm_029.jpg",
+   "line": 4,
+   "move": "drift",
+   "in": "glitch",
+   "word": "TANAMAN"
+  },
+  {
+   "src": "gm_109.jpg",
+   "line": 5,
+   "move": "tiltDown",
+   "in": "zoom"
+  },
+  {
+   "src": "gm_038.jpg",
+   "line": 6,
+   "move": "tiltUp",
+   "in": "push"
+  },
+  {
+   "src": "gm_037.jpg",
+   "line": 6,
+   "move": "zoomIn",
+   "in": "iris",
+   "word": "BATU"
+  },
+  {
+   "src": "gm_022.jpg",
+   "line": 7,
+   "move": "punch",
+   "in": "whipU",
+   "layout": "split2",
+   "extra": [
+    "gm_085.jpg"
+   ]
+  },
+  {
+   "src": "gm_067.jpg",
+   "line": 8,
+   "move": "tiltDown",
+   "in": "slice"
+  },
+  {
+   "src": "gm_138.jpg",
+   "line": 9,
+   "move": "tiltUp",
+   "in": "flash"
+  },
+  {
+   "src": "gm_074.jpg",
+   "line": 9,
+   "move": "zoomIn",
+   "in": "whipR",
+   "word": "LANGIT"
+  },
+  {
+   "src": "gm_030.jpg",
+   "line": 10,
+   "move": "drift",
+   "in": "drop",
+   "layout": "split2",
+   "extra": [
+    "gm_063.jpg"
+   ]
+  },
+  {
+   "src": "gm_020.jpg",
+   "line": 11,
+   "move": "zoomOut",
+   "in": "dip"
+  }
+ ],
+ "titleStyle": "stamp",
+ "priceStyle": "ticket",
+ "look": {
+  "name": "teras-adem",
+  "font": "montserrat",
+  "grade": "film",
+  "grain": 0.03,
+  "vignette": 0.2,
+  "shake": 0.1
+ },
+ "emph": [
+  "120",
+  "ADEM",
+  "GUNUNGNYA",
+  "NGOPI",
+  "BATU",
+  "BERSIH",
+  "EIFFEL",
+  "SORE",
+  "PUAS"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "ADEM",
+   "fx": "zoom"
+  },
+  {
+   "line": 3,
+   "word": "GUNUNGNYA",
+   "fx": "flash"
+  },
+  {
+   "line": 9,
+   "word": "LANGIT",
+   "fx": "pulse"
+  },
+  {
+   "line": 10,
+   "word": "PUAS",
+   "fx": "shake"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "box"
+  },
+  {
+   "line": 2,
+   "style": "note"
+  },
+  {
+   "line": 3,
+   "style": "slam"
+  },
+  {
+   "line": 4,
+   "style": "rambu"
+  },
+  {
+   "line": 5,
+   "style": "stack"
+  },
+  {
+   "line": 6,
+   "style": "karaoke"
+  },
+  {
+   "line": 7,
+   "style": "box"
+  },
+  {
+   "line": 8,
+   "style": "slam"
+  },
+  {
+   "line": 9,
+   "style": "note"
+  },
+  {
+   "line": 10,
+   "style": "rambu"
+  },
+  {
+   "line": 11,
+   "style": "karaoke"
+  }
+ ],
+ "music": {
+  "file": "musik/upbeat-background-music.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 11,
+  "word": "LOKASINYA"
+ },
+ "tier": "murah"
+}
