@@ -1,0 +1,33 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "dua ratus dua ribuan": "202 RIBUAN",
+  "Mee Londri": "MEE LAUNDRY"
+ },
+ "lines": [
+  "Begitu masuk, aku jalan di lorong yang diapit tanaman, adem banget.",
+  "Ini Omah Mee, di Jalan Doho, Kebonsari, Sumbersari.",
+  "Kamarnya mulai dua ratus dua ribuan semalam, dindingnya putih berpanel klasik.",
+  "Kasurnya empuk, ada selendang hijau di atasnya, rapi banget.",
+  "Aku buka gorden, terus duduk di meja kerja dekat jendela.",
+  "Ada juga kamar yang raknya kuning, lucu aja buat foto.",
+  "Gantungan bajunya rak besi sama cermin berdiri, jadi baju nggak kusut.",
+  "Sore aku naik tangga ke lantai dua, santai di balkonnya.",
+  "Mau cuci baju? Ada Mee Londri juga, praktis kok.",
+  "Malamnya aku balik ke kamar, rebahan sampai ketiduran deh.",
+  "Penasaran sama kamarnya? Ketuk aja nama tempat di video ini ya."
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "nama": "Omah Mee Homestay Jember",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "Kamar putih",
+  "berpanel klasik"
+ ],
+ "card": {
+  "photo": "gm_002.jpg",
+  "badge": "Sumbersari",
+  "name": "Omah Mee",
+  "chips": [
+   "Lorong taman",
+   "Mee Laundry"
+  ],
+  "notes": [],
+  "price": "202.416",
+  "priceNote": "per malam · Agoda",
+  "button": "Pesan",
+  "from": [
+   3,
+   "RIBUAN"
+  ],
+  "toLineEnd": 3,
+  "countLabel": "MULAI",
+  "stub": "JEMBER"
+ },
+ "shots": [
+  {
+   "src": "gm_006.jpg",
+   "line": 1,
+   "move": "ramp",
+   "in": "cut"
+  },
+  {
+   "src": "gm_012.jpg",
+   "line": 2,
+   "move": "drift",
+   "in": "dip",
+   "layout": "split2",
+   "extra": [
+    "gm_067.jpg"
+   ]
+  },
+  {
+   "src": "gm_002.jpg",
+   "line": 3,
+   "move": "zoomIn",
+   "in": "iris"
+  },
+  {
+   "src": "gm_042.jpg",
+   "line": 4,
+   "move": "panR",
+   "in": "glitch"
+  },
+  {
+   "src": "gm_011.jpg",
+   "line": 5,
+   "move": "drift",
+   "in": "flash",
+   "layout": "frame"
+  },
+  {
+   "src": "gm_023.jpg",
+   "line": 6,
+   "move": "zoomOut",
+   "in": "spin",
+   "layout": "frame"
+  },
+  {
+   "src": "gm_040.jpg",
+   "line": 7,
+   "move": "tiltDown",
+   "in": "whipL"
+  },
+  {
+   "src": "gm_001.jpg",
+   "line": 8,
+   "move": "drift",
+   "in": "leak",
+   "layout": "split2",
+   "extra": [
+    "gm_024.jpg"
+   ]
+  },
+  {
+   "src": "gm_020.jpg",
+   "line": 9,
+   "move": "zoomIn",
+   "in": "slice",
+   "layout": "frame"
+  },
+  {
+   "src": "gm_037.jpg",
+   "line": 10,
+   "move": "panL",
+   "in": "drop"
+  },
+  {
+   "src": "gm_038.jpg",
+   "line": 11,
+   "move": "zoomOut",
+   "in": "push"
+  }
+ ],
+ "titleStyle": "stamp",
+ "priceStyle": "struk",
+ "look": {
+  "name": "panel-putih",
+  "font": "montserrat",
+  "grade": "warm",
+  "grain": 0.03,
+  "vignette": 0.18,
+  "shake": 0.14
+ },
+ "emph": [
+  "TANAMAN",
+  "OMAH",
+  "202",
+  "HIJAU",
+  "GORDEN",
+  "KUNING",
+  "CERMIN",
+  "BALKONNYA",
+  "PRAKTIS",
+  "KETIDURAN"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "ADEM",
+   "fx": "zoom"
+  },
+  {
+   "line": 4,
+   "word": "EMPUK",
+   "fx": "pulse"
+  },
+  {
+   "line": 6,
+   "word": "KUNING",
+   "fx": "flash"
+  },
+  {
+   "line": 10,
+   "word": "KETIDURAN",
+   "fx": "shake"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "stack"
+  },
+  {
+   "line": 2,
+   "style": "note"
+  },
+  {
+   "line": 3,
+   "style": "emph"
+  },
+  {
+   "line": 4,
+   "style": "box"
+  },
+  {
+   "line": 5,
+   "style": "slam"
+  },
+  {
+   "line": 6,
+   "style": "rambu"
+  },
+  {
+   "line": 7,
+   "style": "stack"
+  },
+  {
+   "line": 8,
+   "style": "emph"
+  },
+  {
+   "line": 9,
+   "style": "rambu"
+  },
+  {
+   "line": 10,
+   "style": "slam"
+  },
+  {
+   "line": 11,
+   "style": "box"
+  }
+ ],
+ "music": {
+  "file": "musik/a-ukulele-tune.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 11,
+  "word": "KETUK"
+ },
+ "tier": "sedang"
+}
