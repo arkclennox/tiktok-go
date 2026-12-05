@@ -1,0 +1,33 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "tiga ratus lima puluh empat ribuan": "354 RIBUAN",
+  "tegal boto": "TEGAL BOTO"
+ },
+ "lines": [
+  "Buka jendela kamar, eh di depanku langsung rel kereta, seru banget.",
+  "Ini One Bliss Guest House, di Jalan Semeru, Tegal Boto, Sumbersari.",
+  "Buat berdua, aku cuma bayar tiga ratus lima puluh empat ribuan semalam, pas kok.",
+  "Masuk lobi, ada pohon bunga pink di samping meja resepsionis.",
+  "Kamarku kasurnya dua, spreinya putih, lampunya hangat banget.",
+  "Di pojok ada kursi santai sama meja kaca, aku ngopi sore di situ.",
+  "Terus aku turun ke ruang tunggu, lantainya marmer, adem deh.",
+  "Yang bikin kaget, ternyata ada ruang gym di sini, lengkap lagi.",
+  "Pagi-pagi aku angkat beban sebentar, habis itu isi botol di dispenser.",
+  "Balkonnya juga ada kursi, enak buat duduk lihat langit sore.",
+  "Pin lokasinya nempel di video ini, pilih tanggalmu terus pesan ya."
+ ]
+}

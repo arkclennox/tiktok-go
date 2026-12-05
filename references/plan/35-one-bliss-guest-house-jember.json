@@ -1,0 +1,247 @@
+{
+ "nama": "One Bliss Guest House",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "Kamar lihat rel",
+  "Ada gym-nya"
+ ],
+ "card": {
+  "photo": "gm_045.jpg",
+  "badge": "Sumbersari",
+  "name": "One Bliss",
+  "chips": [
+   "Ruang gym",
+   "Balkon"
+  ],
+  "notes": [],
+  "price": "354.816",
+  "priceNote": "per malam · Agoda",
+  "button": "Pesan",
+  "from": [
+   3,
+   "RIBUAN"
+  ],
+  "toLineEnd": 3,
+  "countLabel": "MULAI",
+  "stub": "JEMBER"
+ },
+ "shots": [
+  {
+   "src": "gm_071.jpg",
+   "line": 1,
+   "move": "dolly3d",
+   "in": "cut"
+  },
+  {
+   "src": "gm_001.jpg",
+   "line": 2,
+   "layout": "frame",
+   "move": "zoomOut",
+   "in": "iris",
+   "label": "Jl. Semeru 45, Sumbersari"
+  },
+  {
+   "src": "gm_022.jpg",
+   "line": 2,
+   "word": "TEGAL",
+   "move": "tiltUp",
+   "in": "whipR"
+  },
+  {
+   "src": "gm_045.jpg",
+   "line": 3,
+   "move": "zoomIn",
+   "in": "push"
+  },
+  {
+   "src": "gm_037.jpg",
+   "line": 4,
+   "move": "panR",
+   "in": "leak"
+  },
+  {
+   "src": "gm_048.jpg",
+   "line": 5,
+   "move": "tiltDown",
+   "in": "slice"
+  },
+  {
+   "src": "gm_036.jpg",
+   "line": 5,
+   "word": "LAMPUNYA",
+   "move": "zoomIn",
+   "in": "flash"
+  },
+  {
+   "src": "gm_031.jpg",
+   "line": 6,
+   "move": "drift",
+   "in": "dip"
+  },
+  {
+   "src": "gm_055.jpg",
+   "line": 6,
+   "word": "NGOPI",
+   "move": "punch",
+   "in": "zoom",
+   "punch": [
+    6,
+    "NGOPI"
+   ]
+  },
+  {
+   "src": "gm_012.jpg",
+   "line": 7,
+   "move": "zoomOut",
+   "in": "whipL"
+  },
+  {
+   "src": "gm_030.jpg",
+   "line": 7,
+   "word": "MARMER",
+   "move": "tiltDown",
+   "in": "spin"
+  },
+  {
+   "src": "gm_041.jpg",
+   "line": 8,
+   "move": "zoomIn",
+   "in": "glitch"
+  },
+  {
+   "src": "gm_006.jpg",
+   "line": 8,
+   "word": "GYM",
+   "move": "panR",
+   "in": "flash"
+  },
+  {
+   "src": "gm_013.jpg",
+   "line": 9,
+   "layout": "split2",
+   "extra": [
+    "gm_029.jpg"
+   ],
+   "move": "drift",
+   "in": "slice"
+  },
+  {
+   "src": "gm_095.jpg",
+   "line": 9,
+   "word": "ISI",
+   "move": "tiltUp",
+   "in": "push"
+  },
+  {
+   "src": "gm_023.jpg",
+   "line": 10,
+   "move": "zoomOut",
+   "in": "dip"
+  },
+  {
+   "src": "gm_063.jpg",
+   "line": 11,
+   "move": "zoomIn",
+   "in": "leak"
+  }
+ ],
+ "titleStyle": "slam",
+ "priceStyle": "count",
+ "look": {
+  "name": "marmer-film",
+  "font": "fraunces",
+  "grade": "film",
+  "grain": 0.04,
+  "vignette": 0.22,
+  "shake": 0.12
+ },
+ "emph": [
+  "REL",
+  "SEMERU",
+  "354",
+  "PINK",
+  "HANGAT",
+  "NGOPI",
+  "MARMER",
+  "GYM",
+  "DISPENSER",
+  "SORE"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "REL",
+   "fx": "zoom"
+  },
+  {
+   "line": 3,
+   "word": "BERDUA",
+   "fx": "pulse"
+  },
+  {
+   "line": 8,
+   "word": "GYM",
+   "fx": "flash"
+  },
+  {
+   "line": 9,
+   "word": "BEBAN",
+   "fx": "shake"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "rambu"
+  },
+  {
+   "line": 2,
+   "style": "slam"
+  },
+  {
+   "line": 3,
+   "style": "karaoke"
+  },
+  {
+   "line": 4,
+   "style": "emph"
+  },
+  {
+   "line": 5,
+   "style": "note"
+  },
+  {
+   "line": 6,
+   "style": "typeon"
+  },
+  {
+   "line": 7,
+   "style": "rambu"
+  },
+  {
+   "line": 8,
+   "style": "slam"
+  },
+  {
+   "line": 9,
+   "style": "karaoke"
+  },
+  {
+   "line": 10,
+   "style": "emph"
+  },
+  {
+   "line": 11,
+   "style": "note"
+  }
+ ],
+ "music": {
+  "file": "musik/free-uplifting-music.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 11,
+  "word": "PIN"
+ },
+ "tier": "sedang"
+}
