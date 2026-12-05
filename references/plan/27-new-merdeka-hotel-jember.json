@@ -1,0 +1,266 @@
+{
+ "nama": "New Merdeka Hotel",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "Hotel klasik",
+  "Tengah kota"
+ ],
+ "card": {
+  "photo": "gm_076.jpg",
+  "badge": "Bintang 2",
+  "name": "New Merdeka Hotel",
+  "chips": [
+   "Sarapan",
+   "Tengah kota"
+  ],
+  "notes": [],
+  "price": "258.112",
+  "priceNote": "per malam · Traveloka",
+  "button": "Pesan",
+  "from": [
+   3,
+   "SEMALAMNYA"
+  ],
+  "toLineEnd": 3,
+  "countLabel": "MULAI",
+  "stub": "JEMBER"
+ },
+ "shots": [
+  {
+   "src": "gm_005.jpg",
+   "line": 1,
+   "move": "roll",
+   "in": "cut"
+  },
+  {
+   "src": "gm_001.jpg",
+   "line": 1,
+   "move": "zoomOut",
+   "in": "slice",
+   "word": "KLASIK"
+  },
+  {
+   "src": "gm_236.jpg",
+   "line": 2,
+   "move": "zoomIn",
+   "in": "iris",
+   "layout": "frame",
+   "label": "Jl. Sultan Agung 116"
+  },
+  {
+   "src": "gm_076.jpg",
+   "line": 3,
+   "move": "tiltUp",
+   "in": "push"
+  },
+  {
+   "src": "gm_017.jpg",
+   "line": 4,
+   "move": "zoomIn",
+   "in": "dip",
+   "layout": "split2",
+   "extra": [
+    "gm_014.jpg"
+   ]
+  },
+  {
+   "src": "gm_142.jpg",
+   "line": 4,
+   "move": "drift",
+   "in": "flash",
+   "word": "EMPUK"
+  },
+  {
+   "src": "gm_192.jpg",
+   "line": 5,
+   "move": "tiltDown",
+   "in": "zoom"
+  },
+  {
+   "src": "gm_097.jpg",
+   "line": 5,
+   "move": "panR",
+   "in": "whipL",
+   "word": "SEMUA"
+  },
+  {
+   "src": "gm_113.jpg",
+   "line": 6,
+   "move": "zoomIn",
+   "in": "glitch",
+   "layout": "split2",
+   "extra": [
+    "gm_129.jpg"
+   ]
+  },
+  {
+   "src": "gm_104.jpg",
+   "line": 7,
+   "move": "punch",
+   "in": "leak",
+   "punch": [
+    7,
+    "ANGSA"
+   ]
+  },
+  {
+   "src": "gm_155.jpg",
+   "line": 8,
+   "move": "drift",
+   "in": "drop"
+  },
+  {
+   "src": "gm_093.jpg",
+   "line": 8,
+   "move": "tiltUp",
+   "in": "slice",
+   "word": "REBAHAN"
+  },
+  {
+   "src": "gm_125.jpg",
+   "line": 9,
+   "move": "panL",
+   "in": "push"
+  },
+  {
+   "src": "gm_016.jpg",
+   "line": 9,
+   "move": "zoomOut",
+   "in": "iris",
+   "word": "PRASMANANNYA",
+   "layout": "split2",
+   "extra": [
+    "gm_157.jpg"
+   ]
+  },
+  {
+   "src": "gm_039.jpg",
+   "line": 10,
+   "move": "zoomIn",
+   "in": "whipU"
+  },
+  {
+   "src": "gm_147.jpg",
+   "line": 10,
+   "move": "panR",
+   "in": "dip",
+   "word": "BUAH"
+  },
+  {
+   "src": "gm_037.jpg",
+   "line": 11,
+   "move": "tiltUp",
+   "in": "flash"
+  },
+  {
+   "src": "gm_047.jpg",
+   "line": 12,
+   "move": "zoomIn",
+   "in": "spin"
+  }
+ ],
+ "titleStyle": "note",
+ "priceStyle": "count",
+ "look": {
+  "name": "klasik-kota",
+  "font": "anton",
+  "grade": "warm",
+  "grain": 0.04,
+  "vignette": 0.25,
+  "shake": 0.16
+ },
+ "emph": [
+  "KLASIK",
+  "MERDEKA",
+  "250",
+  "EMPUK",
+  "HALAMAN",
+  "LUKISAN",
+  "ANGSA",
+  "LEGA",
+  "PRASMANANNYA",
+  "BUAH",
+  "CANTIK"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "KLASIK",
+   "fx": "zoom"
+  },
+  {
+   "line": 5,
+   "word": "HALAMAN",
+   "fx": "flash"
+  },
+  {
+   "line": 7,
+   "word": "ANGSA",
+   "fx": "pulse"
+  },
+  {
+   "line": 11,
+   "word": "CANTIK",
+   "fx": "shake"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "note"
+  },
+  {
+   "line": 2,
+   "style": "box"
+  },
+  {
+   "line": 3,
+   "style": "typeon"
+  },
+  {
+   "line": 4,
+   "style": "rambu"
+  },
+  {
+   "line": 5,
+   "style": "emph"
+  },
+  {
+   "line": 6,
+   "style": "karaoke"
+  },
+  {
+   "line": 7,
+   "style": "box"
+  },
+  {
+   "line": 8,
+   "style": "note"
+  },
+  {
+   "line": 9,
+   "style": "typeon"
+  },
+  {
+   "line": 10,
+   "style": "emph"
+  },
+  {
+   "line": 11,
+   "style": "rambu"
+  },
+  {
+   "line": 12,
+   "style": "karaoke"
+  }
+ ],
+ "music": {
+  "file": "musik/free-uplifting-music.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 12,
+  "word": "LOKASINYA"
+ },
+ "tier": "sedang"
+}

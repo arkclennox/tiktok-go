@@ -1,0 +1,35 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "dua ratus lima puluhan ribu": "250 RIBUAN",
+  "nyu merdeka hotel": "NEW MERDEKA HOTEL",
+  "jember": "JEMBER"
+ },
+ "lines": [
+  "Kali ini aku nginep di hotel klasik, pas di tengah kota Jember.",
+  "Namanya Nyu Merdeka Hotel, di Jalan Sultan Agung.",
+  "Semalamnya mulai dua ratus lima puluhan ribu, tipe kamarnya banyak.",
+  "Masuk lobi, aku langsung duduk di sofa kulitnya, empuk banget.",
+  "Terus aku ke balkon atas, eh ternyata semua kamar ngelilingin halaman tengah.",
+  "Aku jalan pelan di balkonnya, liatin lukisan gede di bawah sana.",
+  "Buka pintu kamar, handuknya udah dibentuk angsa di atas kasur.",
+  "Kasurnya lega, aku rebahan dulu deh sebentar.",
+  "Paginya aku turun sarapan, pilihan prasmanannya banyak juga.",
+  "Aku ambil nasi pecel, terus buah segar buat penutup.",
+  "Sore-sore aku liat langit dari lantai atas, cantik banget ya.",
+  "Kalau ke Jember lagi, cek tag lokasinya di sini aja."
+ ]
+}
