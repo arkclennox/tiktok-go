@@ -1,0 +1,225 @@
+{
+ "nama": "Mango Homestay Jember",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "Kamar jerapah",
+  "di Kaliwates"
+ ],
+ "card": {
+  "photo": "gm_073.jpg",
+  "badge": "Kaliwates",
+  "name": "Mango Homestay",
+  "chips": [
+   "Mango Cafe",
+   "Balkon tanaman"
+  ],
+  "notes": [],
+  "price": "191.816",
+  "priceNote": "per malam · Traveloka",
+  "button": "Pesan",
+  "from": [
+   3,
+   "RIBUAN"
+  ],
+  "toLineEnd": 3,
+  "countLabel": "MULAI",
+  "stub": "JEMBER"
+ },
+ "shots": [
+  {
+   "src": "gm_012.jpg",
+   "line": 1,
+   "move": "roll",
+   "in": "cut"
+  },
+  {
+   "src": "gm_005.jpg",
+   "line": 2,
+   "move": "zoomOut",
+   "in": "drop",
+   "layout": "frame",
+   "label": "Jl. Majapahit C-29, Sempusari"
+  },
+  {
+   "src": "gm_073.jpg",
+   "line": 3,
+   "move": "zoomIn",
+   "in": "push"
+  },
+  {
+   "src": "gm_049.jpg",
+   "line": 4,
+   "move": "panR",
+   "in": "leak"
+  },
+  {
+   "src": "gm_014.jpg",
+   "line": 5,
+   "move": "tiltDown",
+   "in": "spin"
+  },
+  {
+   "src": "gm_024.jpg",
+   "line": 6,
+   "move": "drift",
+   "in": "whipR"
+  },
+  {
+   "src": "gm_016.jpg",
+   "line": 7,
+   "move": "panL",
+   "in": "iris"
+  },
+  {
+   "src": "gm_017.jpg",
+   "line": 7,
+   "move": "zoomIn",
+   "in": "slice",
+   "word": "KAFENYA"
+  },
+  {
+   "src": "gm_058n.jpg",
+   "line": 8,
+   "move": "tiltDown",
+   "in": "push",
+   "layout": "frame"
+  },
+  {
+   "src": "gm_030.jpg",
+   "line": 9,
+   "move": "punch",
+   "in": "zoom",
+   "punch": [
+    9,
+    "MIE"
+   ]
+  },
+  {
+   "src": "gm_037.jpg",
+   "line": 10,
+   "move": "zoomIn",
+   "in": "flash"
+  },
+  {
+   "src": "gm_011.jpg",
+   "line": 11,
+   "move": "tiltUp",
+   "in": "dip",
+   "layout": "split2",
+   "extra": [
+    "gm_072.jpg"
+   ]
+  },
+  {
+   "src": "gm_038n.jpg",
+   "line": 12,
+   "move": "zoomOut",
+   "in": "glitch"
+  }
+ ],
+ "titleStyle": "slam",
+ "priceStyle": "sticker",
+ "look": {
+  "name": "kafe-jerapah",
+  "font": "fraunces",
+  "grade": "punchy",
+  "grain": 0.03,
+  "vignette": 0.18,
+  "shake": 0.14
+ },
+ "emph": [
+  "JERAPAH",
+  "MANGO",
+  "191",
+  "BESAR",
+  "KERJA",
+  "TANAMAN",
+  "ANGINNYA",
+  "KAFENYA",
+  "12",
+  "BAWANG",
+  "LUCU",
+  "PALEMNYA"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "JERAPAH",
+   "fx": "zoom"
+  },
+  {
+   "line": 8,
+   "word": "12",
+   "fx": "pulse"
+  },
+  {
+   "line": 10,
+   "word": "LUCU",
+   "fx": "flash"
+  },
+  {
+   "line": 6,
+   "word": "ANGINNYA",
+   "fx": "shake"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "slam"
+  },
+  {
+   "line": 2,
+   "style": "emph"
+  },
+  {
+   "line": 3,
+   "style": "box"
+  },
+  {
+   "line": 4,
+   "style": "note"
+  },
+  {
+   "line": 5,
+   "style": "karaoke"
+  },
+  {
+   "line": 6,
+   "style": "stack"
+  },
+  {
+   "line": 7,
+   "style": "emph"
+  },
+  {
+   "line": 8,
+   "style": "slam"
+  },
+  {
+   "line": 9,
+   "style": "karaoke"
+  },
+  {
+   "line": 10,
+   "style": "emph"
+  },
+  {
+   "line": 11,
+   "style": "stack"
+  },
+  {
+   "line": 12,
+   "style": "box"
+  }
+ ],
+ "music": {
+  "file": "musik/upbeat-background-music.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 12,
+  "word": "LOKASI"
+ },
+ "tier": "sedang"
+}

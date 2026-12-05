@@ -1,0 +1,36 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "seratus sembilan puluh satu ribuan": "191 RIBUAN",
+  "dua belas ribu": "12 RIBU",
+  "homstei": "HOMESTAY",
+  "Mango Kafe": "MANGO CAFE"
+ },
+ "lines": [
+  "Baru taruh tas, aku langsung senyum, dinding kamarnya ada gambar jerapah.",
+  "Ini Mango homstei, di Jalan Majapahit, Sempusari, Kaliwates.",
+  "Semalamnya mulai seratus sembilan puluh satu ribuan, kasurnya besar lagi.",
+  "Ada meja kecil sama kursi, jadi aku bisa kerja sebentar di kamar.",
+  "Keluar kamar, aku jalan di lorong balkon, pagarnya penuh tanaman.",
+  "Terus aku berdiri bentar di balkon, anginnya enak banget.",
+  "Turun ke bawah, ternyata ada kafenya sendiri, namanya Mango Kafe.",
+  "Aku lihat menunya, nasi goreng cuma dua belas ribu, murah kok.",
+  "Aku pesan mie, bawang gorengnya banyak, enak banget.",
+  "Ada juga nasi yang dibentuk muka anjing kecil, lucu deh.",
+  "Pagi-pagi aku keluar ke halaman, pohon palemnya rindang, adem ya.",
+  "Mau nginep juga? Ketuk aja lokasi yang aku tag di video ini."
+ ]
+}
