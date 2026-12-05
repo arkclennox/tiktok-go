@@ -101,3 +101,4 @@ Kalau sebuah pelajaran bisa dicek mesin, tambahkan juga ke `template/lint.py` (a
 - 2026-12-05 (Hotel 91): foto papan nama yang hurufnya terpotong dari aslinya (gm_113 'TEL 91') lolos cek pertama; papan nama dengan huruf terpotong = ganti foto (fasad/resepsionis yang namanya utuh).
 - 2026-12-05 (Arowana): lint 'parkir' menolak baris carport pribadi; tulis 'mobil berhenti pas di depan pintu kamar' (keunggulan nyata tanpa kata parkir). Foto HP dengan watermark 'Vivo V11 Pro' atau orang di pojok -> crop jadi gm_XXXn.jpg, jangan dipakai mentah. replace angka jam: tulis 'JAM 13' bukan 'JAM 13.00' (titik dibuang jadi 1300).
 - 2026-12-05 Alice: shot <0,8 s muncul saat kata pemicu terlalu dekat → majukan kata pemicu; foto galon harus tampak di baris galon (tukar foto sebelum render).
+- 2026-12-05 Karunia: frame akhir shot taman memperlihatkan staf + pelat nomor motor (gm_012) → crop gm_012n; periksa frame c tiap shot pan.

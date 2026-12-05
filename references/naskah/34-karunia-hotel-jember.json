@@ -1,0 +1,20 @@
+{
+ "tts": {"provider": "elevenlabs", "voiceId": "iWydkXKoiVtvdn4vLKp9", "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {"stability": 0.4, "similarity_boost": 0.8, "style": 0.35, "speed": 1.2, "use_speaker_boost": true}},
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {"sembilan puluh tiga ribu": "93 RIBU", "mister wahid": "MR WAHID"},
+ "lines": [
+  "Sembilan puluh tiga ribu semalam, aku dapet kamar bersih yang kasurnya bermotif batik.",
+  "Namanya Karunia Hotel, di Jalan Mister Wahid, Wirowongso, Ajung.",
+  "Masuk lobi, meja resepsionisnya dari kayu, lantainya putih mengkilap.",
+  "Keluar kamar, lorongnya panjang banget, tengahnya ada taman memanjang.",
+  "Aku duduk di bangku kayu depan kamar, adem kena angin sore.",
+  "Di kamar ada meja kecil warna oranye, pas buat taruh barang.",
+  "Lapar dikit, aku mampir ke toko kecil di lobi, ada kulkas minumnya juga.",
+  "Terus makan di ruang makan, taplaknya kotak-kotak, kursinya oranye.",
+  "Habis itu ngobrol di meja kayu panjang, enak banget buat nongkrong.",
+  "Taman depannya rimbun, pohonnya teduh, aku betah deh.",
+  "Lokasinya ada di pin video ini, tinggal ketuk terus pesan ya."
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "nama": "Karunia Hotel Jember",
+ "bahan": "../bahan-gmaps",
+ "tier": "murah",
+ "title": [
+  "93 ribu",
+  "Lorong taman"
+ ],
+ "titleStyle": "stamp",
+ "priceStyle": "ticket",
+ "card": {
+  "photo": "gm_042n.jpg",
+  "badge": "Ajung",
+  "name": "Karunia Hotel",
+  "chips": [
+   "Lorong taman",
+   "Mini store"
+  ],
+  "notes": [],
+  "price": "93.436",
+  "priceNote": "per malam · Traveloka",
+  "button": "Pesan",
+  "from": [
+   1,
+   "SEMALAM"
+  ],
+  "toLineEnd": 1,
+  "countLabel": "MULAI",
+  "stub": "JEMBER"
+ },
+ "look": {
+  "name": "kayu-oranye",
+  "font": "anton",
+  "grade": "warm",
+  "grain": 0.03,
+  "vignette": 0.2,
+  "shake": 0.17
+ },
+ "shots": [
+  {
+   "src": "gm_042n.jpg",
+   "line": 1,
+   "move": "punch",
+   "in": "cut",
+   "punch": [
+    1,
+    "BATIK"
+   ]
+  },
+  {
+   "src": "gm_004.jpg",
+   "line": 2,
+   "layout": "frame",
+   "move": "zoomOut",
+   "in": "drop",
+   "label": "Jl. Mr Wahid, Wirowongso"
+  },
+  {
+   "src": "gm_021.jpg",
+   "line": 2,
+   "word": "WIROWONGSO",
+   "move": "panR",
+   "in": "whipL"
+  },
+  {
+   "src": "gm_071.jpg",
+   "line": 3,
+   "move": "zoomIn",
+   "in": "push"
+  },
+  {
+   "src": "gm_008.jpg",
+   "line": 4,
+   "move": "tiltDown",
+   "in": "slice"
+  },
+  {
+   "src": "gm_024.jpg",
+   "line": 4,
+   "word": "TAMAN",
+   "move": "drift",
+   "in": "leak"
+  },
+  {
+   "src": "gm_062.jpg",
+   "line": 5,
+   "move": "panL",
+   "in": "dip"
+  },
+  {
+   "src": "gm_043.jpg",
+   "line": 5,
+   "word": "ADEM",
+   "move": "zoomIn",
+   "in": "flash"
+  },
+  {
+   "src": "gm_022n.jpg",
+   "line": 6,
+   "move": "tiltUp",
+   "in": "iris"
+  },
+  {
+   "src": "gm_070.jpg",
+   "line": 7,
+   "layout": "frame",
+   "move": "zoomOut",
+   "in": "drop"
+  },
+  {
+   "src": "gm_060.jpg",
+   "line": 8,
+   "move": "panR",
+   "in": "whipR"
+  },
+  {
+   "src": "gm_007.jpg",
+   "line": 8,
+   "word": "KURSINYA",
+   "move": "zoomIn",
+   "in": "spin"
+  },
+  {
+   "src": "gm_088.jpg",
+   "line": 9,
+   "layout": "split2",
+   "extra": [
+    "gm_096.jpg"
+   ],
+   "move": "drift",
+   "in": "glitch"
+  },
+  {
+   "src": "gm_012n.jpg",
+   "line": 10,
+   "move": "panL",
+   "in": "zoom"
+  },
+  {
+   "src": "gm_120.jpg",
+   "line": 10,
+   "word": "TEDUH",
+   "move": "tiltUp",
+   "in": "dip"
+  },
+  {
+   "src": "gm_073.jpg",
+   "line": 11,
+   "move": "zoomOut",
+   "in": "push"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "box"
+  },
+  {
+   "line": 2,
+   "style": "slam"
+  },
+  {
+   "line": 3,
+   "style": "karaoke"
+  },
+  {
+   "line": 4,
+   "style": "rambu"
+  },
+  {
+   "line": 5,
+   "style": "emph"
+  },
+  {
+   "line": 6,
+   "style": "rambu"
+  },
+  {
+   "line": 7,
+   "style": "typeon"
+  },
+  {
+   "line": 8,
+   "style": "box"
+  },
+  {
+   "line": 9,
+   "style": "karaoke"
+  },
+  {
+   "line": 10,
+   "style": "stack"
+  },
+  {
+   "line": 11,
+   "style": "slam"
+  }
+ ],
+ "emph": [
+  "93",
+  "BATIK",
+  "KARUNIA",
+  "KAYU",
+  "PANJANG",
+  "ADEM",
+  "ORANYE",
+  "KULKAS",
+  "KOTAK-KOTAK",
+  "NONGKRONG",
+  "TEDUH"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "BATIK",
+   "fx": "zoom"
+  },
+  {
+   "line": 4,
+   "word": "TAMAN",
+   "fx": "pulse"
+  },
+  {
+   "line": 8,
+   "word": "ORANYE",
+   "fx": "flash"
+  },
+  {
+   "line": 10,
+   "word": "BETAH",
+   "fx": "shake"
+  }
+ ],
+ "music": {
+  "file": "musik/summer-guitar-hip-hop-beat.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 11,
+  "word": "LOKASINYA"
+ }
+}
