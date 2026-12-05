@@ -1,0 +1,34 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "seratus empat puluh lima ribuan": "145 RIBUAN",
+  "alis homstei": "ALICE'S HOMESTAY",
+  "delapan menit": "8 MENIT"
+ },
+ "lines": [
+  "Cuma seratus empat puluh lima ribuan semalam, kamarku temboknya kuning, terang banget.",
+  "Namanya Alis Homstei Syariah, di Jalan Citarum, Jemberlor, Patrang.",
+  "Dari Stasiun Jember aku cukup jalan kaki delapan menit, deket banget.",
+  "Masuk pintunya, lorongnya putih bersih, ada lukisan di dinding.",
+  "Bantal merahnya empuk, aku langsung tiduran sebentar deh.",
+  "Ada meja sama kursi juga di pojok, pas buat kerja sebentar.",
+  "Malamnya aku masak di dapur bersama, ada kompor sama penanak nasi.",
+  "Galon air minumnya juga ada, tinggal isi botol aja.",
+  "Terus aku duduk di ruang depan, ada rak camilan sama meja bundar.",
+  "Naik tangga ke lantai dua, semuanya bersih dan terang.",
+  "Lokasinya udah aku tandai di video ini, langsung cek aja ya."
+ ]
+}

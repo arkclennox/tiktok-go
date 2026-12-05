@@ -1,0 +1,265 @@
+{
+ "nama": "Alice's Homestay Syariah",
+ "bahan": "../bahan-gmaps",
+ "tier": "murah",
+ "title": [
+  "145 ribuan",
+  "Ada dapurnya"
+ ],
+ "titleStyle": "mask",
+ "priceStyle": "struk",
+ "card": {
+  "photo": "gm_007.jpg",
+  "badge": "Patrang",
+  "name": "Alice's Homestay",
+  "chips": [
+   "Dapur bersama",
+   "Dekat stasiun"
+  ],
+  "notes": [],
+  "price": "145.664",
+  "priceNote": "per malam · Traveloka",
+  "button": "Pesan",
+  "from": [
+   1,
+   "SEMALAM"
+  ],
+  "toLineEnd": 1,
+  "countLabel": "MULAI",
+  "stub": "JEMBER",
+  "items": [
+   [
+    "Kamar",
+    "145.664"
+   ],
+   [
+    "Dapur bersama",
+    "ada"
+   ],
+   [
+    "Stasiun",
+    "8 menit"
+   ]
+  ],
+  "receiptNote": "per malam · Traveloka",
+  "stamp": "JEMBER"
+ },
+ "look": {
+  "name": "kuning-terang",
+  "font": "montserrat",
+  "grade": "cool",
+  "grain": 0.02,
+  "vignette": 0.15,
+  "shake": 0.16
+ },
+ "shots": [
+  {
+   "src": "gm_014.jpg",
+   "line": 1,
+   "move": "roll",
+   "in": "cut"
+  },
+  {
+   "src": "gm_021.jpg",
+   "line": 1,
+   "word": "KAMARKU",
+   "move": "panR",
+   "in": "spin"
+  },
+  {
+   "src": "gm_107.jpg",
+   "line": 2,
+   "layout": "frame",
+   "move": "zoomOut",
+   "in": "drop",
+   "label": "Jl. Citarum 10, Jemberlor"
+  },
+  {
+   "src": "gm_045.jpg",
+   "line": 2,
+   "word": "CITARUM",
+   "move": "drift",
+   "in": "whipL"
+  },
+  {
+   "src": "gm_109.jpg",
+   "line": 3,
+   "move": "zoomIn",
+   "in": "push"
+  },
+  {
+   "src": "gm_034.jpg",
+   "line": 4,
+   "move": "tiltDown",
+   "in": "dip"
+  },
+  {
+   "src": "gm_052.jpg",
+   "line": 4,
+   "word": "LUKISAN",
+   "move": "zoomIn",
+   "in": "flash"
+  },
+  {
+   "src": "gm_007.jpg",
+   "line": 5,
+   "move": "tiltUp",
+   "in": "iris"
+  },
+  {
+   "src": "gm_031.jpg",
+   "line": 5,
+   "word": "TIDURAN",
+   "move": "punch",
+   "in": "zoom",
+   "punch": [
+    5,
+    "TIDURAN"
+   ]
+  },
+  {
+   "src": "gm_013.jpg",
+   "line": 6,
+   "layout": "split2",
+   "extra": [
+    "gm_004.jpg"
+   ],
+   "move": "drift",
+   "in": "leak"
+  },
+  {
+   "src": "gm_036.jpg",
+   "line": 7,
+   "move": "panR",
+   "in": "whipR"
+  },
+  {
+   "src": "gm_037.jpg",
+   "line": 7,
+   "word": "KOMPOR",
+   "layout": "frame",
+   "move": "zoomIn",
+   "in": "drop"
+  },
+  {
+   "src": "gm_054.jpg",
+   "line": 8,
+   "move": "tiltDown",
+   "in": "glitch"
+  },
+  {
+   "src": "gm_084.jpg",
+   "line": 9,
+   "move": "zoomOut",
+   "in": "spin"
+  },
+  {
+   "src": "gm_020.jpg",
+   "line": 10,
+   "move": "tiltUp",
+   "in": "whipU"
+  },
+  {
+   "src": "gm_040.jpg",
+   "line": 10,
+   "word": "SEMUANYA",
+   "move": "panL",
+   "in": "cut"
+  },
+  {
+   "src": "gm_026.jpg",
+   "line": 11,
+   "move": "zoomIn",
+   "in": "push"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "box"
+  },
+  {
+   "line": 2,
+   "style": "rambu"
+  },
+  {
+   "line": 3,
+   "style": "slam"
+  },
+  {
+   "line": 4,
+   "style": "typeon"
+  },
+  {
+   "line": 5,
+   "style": "note"
+  },
+  {
+   "line": 6,
+   "style": "emph"
+  },
+  {
+   "line": 7,
+   "style": "slam"
+  },
+  {
+   "line": 8,
+   "style": "box"
+  },
+  {
+   "line": 9,
+   "style": "stack"
+  },
+  {
+   "line": 10,
+   "style": "typeon"
+  },
+  {
+   "line": 11,
+   "style": "note"
+  }
+ ],
+ "emph": [
+  "145",
+  "KUNING",
+  "CITARUM",
+  "8",
+  "LUKISAN",
+  "TIDURAN",
+  "MEJA",
+  "DAPUR",
+  "GALON",
+  "CAMILAN",
+  "TERANG"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "KAMARKU",
+   "fx": "zoom"
+  },
+  {
+   "line": 3,
+   "word": "DEKET",
+   "fx": "pulse"
+  },
+  {
+   "line": 7,
+   "word": "DAPUR",
+   "fx": "flash"
+  },
+  {
+   "line": 10,
+   "word": "TERANG",
+   "fx": "shake"
+  }
+ ],
+ "music": {
+  "file": "musik/tropicorp-advertisement.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 11,
+  "word": "LOKASINYA"
+ }
+}
