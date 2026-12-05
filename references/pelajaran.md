@@ -103,3 +103,4 @@ Kalau sebuah pelajaran bisa dicek mesin, tambahkan juga ke `template/lint.py` (a
 - 2026-12-05 Alice: shot <0,8 s muncul saat kata pemicu terlalu dekat → majukan kata pemicu; foto galon harus tampak di baris galon (tukar foto sebelum render).
 - 2026-12-05 Karunia: frame akhir shot taman memperlihatkan staf + pelat nomor motor (gm_012) → crop gm_012n; periksa frame c tiap shot pan.
 - 2026-12-05 One Bliss: foto mendatar dengan sisi pendek <2074 px (mis. 1688L) atau tegak <1166 px DIPERBESAR di layout full → pakai split2/frame atau foto tegak; pan di foto lebar bisa berakhir di dinding kosong saat kata kunci diucapkan (ganti ke zoomOut).
+- 2026-12-05 Safari: foto sarapan punya kop surat hotel di pojok atas (gm_036) → crop gm_036n; periksa teks kecil di tepi foto makanan/meja.

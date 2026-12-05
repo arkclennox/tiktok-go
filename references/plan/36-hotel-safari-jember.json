@@ -1,0 +1,266 @@
+{
+ "nama": "Hotel Safari Jember",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "170 ribu",
+  "Hotel taman"
+ ],
+ "card": {
+  "photo": "gm_027.jpg",
+  "badge": "Kaliwates",
+  "name": "Hotel Safari",
+  "chips": [
+   "Sarapan",
+   "Taman"
+  ],
+  "notes": [],
+  "price": "169.944",
+  "priceNote": "per malam · tiket.com",
+  "button": "Pesan",
+  "from": [
+   1,
+   "SEMALAM"
+  ],
+  "toLineEnd": 1,
+  "countLabel": "MULAI",
+  "stub": "JEMBER"
+ },
+ "shots": [
+  {
+   "src": "gm_027.jpg",
+   "line": 1,
+   "move": "punch",
+   "in": "cut",
+   "punch": [
+    1,
+    "SARAPAN"
+   ]
+  },
+  {
+   "src": "gm_024.jpg",
+   "line": 2,
+   "layout": "frame",
+   "move": "zoomOut",
+   "in": "push",
+   "label": "Jl. KH Ahmad Dahlan 33, Kepatihan"
+  },
+  {
+   "src": "gm_046.jpg",
+   "line": 2,
+   "word": "KEPATIHAN",
+   "move": "tiltDown",
+   "in": "whipL"
+  },
+  {
+   "src": "gm_018.jpg",
+   "line": 3,
+   "move": "zoomIn",
+   "in": "iris"
+  },
+  {
+   "src": "gm_047.jpg",
+   "line": 3,
+   "word": "EMAS",
+   "move": "panR",
+   "in": "flash"
+  },
+  {
+   "src": "gm_044.jpg",
+   "line": 4,
+   "move": "panL",
+   "in": "leak"
+  },
+  {
+   "src": "gm_003.jpg",
+   "line": 4,
+   "word": "JEMBATAN",
+   "move": "punch",
+   "in": "zoom",
+   "punch": [
+    4,
+    "JEMBATAN"
+   ]
+  },
+  {
+   "src": "gm_053.jpg",
+   "line": 5,
+   "move": "drift",
+   "in": "dip"
+  },
+  {
+   "src": "gm_020.jpg",
+   "line": 5,
+   "word": "TANGGA",
+   "layout": "split2",
+   "extra": [
+    "gm_030.jpg"
+   ],
+   "move": "zoomIn",
+   "in": "slice"
+  },
+  {
+   "src": "gm_073.jpg",
+   "line": 6,
+   "move": "zoomOut",
+   "in": "whipR"
+  },
+  {
+   "src": "gm_016.jpg",
+   "line": 7,
+   "move": "panR",
+   "in": "glitch"
+  },
+  {
+   "src": "gm_056.jpg",
+   "line": 7,
+   "word": "MEJANYA",
+   "move": "zoomOut",
+   "in": "spin"
+  },
+  {
+   "src": "gm_006.jpg",
+   "line": 8,
+   "move": "zoomIn",
+   "in": "push"
+  },
+  {
+   "src": "gm_036n.jpg",
+   "line": 8,
+   "word": "TEMPE",
+   "move": "tiltDown",
+   "in": "flash"
+  },
+  {
+   "src": "gm_060.jpg",
+   "line": 9,
+   "layout": "frame",
+   "move": "zoomOut",
+   "in": "drop"
+  },
+  {
+   "src": "gm_015.jpg",
+   "line": 9,
+   "word": "TANAMAN",
+   "move": "tiltDown",
+   "in": "leak"
+  },
+  {
+   "src": "gm_039.jpg",
+   "line": 10,
+   "move": "zoomIn",
+   "in": "dip"
+  },
+  {
+   "src": "gm_029.jpg",
+   "line": 10,
+   "word": "ENAK",
+   "move": "drift",
+   "in": "whipL"
+  },
+  {
+   "src": "gm_028.jpg",
+   "line": 11,
+   "move": "zoomOut",
+   "in": "push"
+  }
+ ],
+ "titleStyle": "type",
+ "priceStyle": "sticker",
+ "look": {
+  "name": "taman-safari",
+  "font": "archivo",
+  "grade": "punchy",
+  "grain": 0.03,
+  "vignette": 0.2,
+  "shake": 0.15
+ },
+ "emph": [
+  "170",
+  "SAFARI",
+  "EMAS",
+  "MERAH",
+  "BATU",
+  "KULKAS",
+  "KAYU",
+  "KERUPUK",
+  "HIJAUNYA",
+  "RIMBUN"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "SARAPAN",
+   "fx": "zoom"
+  },
+  {
+   "line": 4,
+   "word": "JEMBATAN",
+   "fx": "pulse"
+  },
+  {
+   "line": 8,
+   "word": "KERUPUK",
+   "fx": "shake"
+  },
+  {
+   "line": 3,
+   "word": "UNIK",
+   "fx": "flash"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "box"
+  },
+  {
+   "line": 2,
+   "style": "note"
+  },
+  {
+   "line": 3,
+   "style": "karaoke"
+  },
+  {
+   "line": 4,
+   "style": "stack"
+  },
+  {
+   "line": 5,
+   "style": "rambu"
+  },
+  {
+   "line": 6,
+   "style": "typeon"
+  },
+  {
+   "line": 7,
+   "style": "slam"
+  },
+  {
+   "line": 8,
+   "style": "box"
+  },
+  {
+   "line": 9,
+   "style": "note"
+  },
+  {
+   "line": 10,
+   "style": "karaoke"
+  },
+  {
+   "line": 11,
+   "style": "rambu"
+  }
+ ],
+ "music": {
+  "file": "musik/tropical-shore-cinematic-edm-music.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 11,
+  "word": "LOKASINYA"
+ },
+ "tier": "murah"
+}

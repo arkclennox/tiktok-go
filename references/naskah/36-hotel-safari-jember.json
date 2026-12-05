@@ -1,0 +1,33 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "seratus tujuh puluh ribu": "170 RIBU",
+  "kiai haji ahmad dahlan": "KH AHMAD DAHLAN"
+ },
+ "lines": [
+  "Nggak sampai seratus tujuh puluh ribu semalam, aku udah dapet kamar sama sarapan, lumayan banget.",
+  "Ini Hotel Safari, di Jalan Kiai Haji Ahmad Dahlan, Kepatihan, Kaliwates.",
+  "Masuknya lewat pintu bulat yang ukirannya emas, unik banget.",
+  "Menjelang magrib aku keliling taman, eh ada jembatan merah kecil di atas kolam.",
+  "Di pojok taman ada tebing batu sama tangga, kayak lagi di hutan deh.",
+  "Balik ke kamar, ada lemari kayu sama kulkas kecil juga, praktis.",
+  "Besok paginya aku ke ruang makan, mejanya kayu tebal semua.",
+  "Sarapanku nasi sama telur, ditambah tempe dan kerupuk, aku habisin deh.",
+  "Habis itu aku ngeteh di teras, tanaman hijaunya ada di mana-mana.",
+  "Lorong depan kamarnya juga rimbun, enak buat jalan pagi.",
+  "Kalau penasaran, lokasinya bisa kamu ketuk di video ini ya."
+ ]
+}
