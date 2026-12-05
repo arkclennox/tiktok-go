@@ -1,0 +1,33 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "seratus tujuh puluh ribuan": "170 RIBUAN",
+  "flamboyan": "FLAMBOYAN"
+ },
+ "lines": [
+  "Seratus tujuh puluh ribuan semalam, kamarku ada lukisan bunga lili gede banget.",
+  "Namanya Hotel Flamboyan, di Jalan Teuku Umar, Tegal Besar.",
+  "Pas baru datang, meja resepsionisnya juga dihiasi lukisan bunga.",
+  "Kasurnya lebar, spreinya rapi, aku langsung rebahan deh.",
+  "Keluar kamar, lorongnya ngelilingin taman kecil di tengah.",
+  "Aku duduk di kursi kayu, lihat pot-pot tanaman di bawah, adem banget.",
+  "Naik ke lantai atas, cahaya masuk dari atap kaca, terang sampai bawah.",
+  "Pagi-pagi sarapan dulu, ada nasi goreng sama telur ceploknya.",
+  "Habis makan, aku santai lagi di teras depan kamar.",
+  "Sebelum jalan, aku duduk sebentar di lobi depan yang terang.",
+  "Lokasinya aku tempel di video ini, tinggal klik terus pesan kamarnya ya."
+ ]
+}

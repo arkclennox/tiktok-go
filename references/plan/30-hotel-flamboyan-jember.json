@@ -1,0 +1,239 @@
+{
+ "nama": "Hotel Flamboyan",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "170 ribuan",
+  "Kamar berlukisan"
+ ],
+ "card": {
+  "photo": "gm_004.jpg",
+  "badge": "Tegal Besar",
+  "name": "Hotel Flamboyan",
+  "chips": [
+   "Taman tengah",
+   "Sarapan"
+  ],
+  "notes": [],
+  "price": "171.744",
+  "priceNote": "per malam · Agoda",
+  "button": "Pesan",
+  "from": [
+   1,
+   "SEMALAM"
+  ],
+  "toLineEnd": 1,
+  "countLabel": "MULAI",
+  "stub": "JEMBER"
+ },
+ "shots": [
+  {
+   "src": "gm_004.jpg",
+   "line": 1,
+   "move": "punch",
+   "in": "cut"
+  },
+  {
+   "src": "gm_014.jpg",
+   "line": 2,
+   "move": "zoomIn",
+   "in": "whipL",
+   "layout": "frame",
+   "label": "Jl. Teuku Umar 78, Tegal Besar"
+  },
+  {
+   "src": "gm_017.jpg",
+   "line": 3,
+   "move": "panR",
+   "in": "dip"
+  },
+  {
+   "src": "gm_053.jpg",
+   "line": 4,
+   "move": "tiltDown",
+   "in": "slice",
+   "layout": "split2",
+   "extra": [
+    "gm_028.jpg"
+   ]
+  },
+  {
+   "src": "gm_026.jpg",
+   "line": 5,
+   "move": "zoomIn",
+   "in": "leak"
+  },
+  {
+   "src": "gm_018.jpg",
+   "line": 6,
+   "move": "panL",
+   "in": "glitch"
+  },
+  {
+   "src": "gm_037.jpg",
+   "line": 6,
+   "move": "tiltUp",
+   "in": "zoom",
+   "word": "POT-POT"
+  },
+  {
+   "src": "gm_036.jpg",
+   "line": 7,
+   "move": "zoomOut",
+   "in": "whipU"
+  },
+  {
+   "src": "gm_015.jpg",
+   "line": 7,
+   "move": "drift",
+   "in": "flash",
+   "layout": "frame",
+   "label": "Atap kaca",
+   "word": "CAHAYA"
+  },
+  {
+   "src": "gm_045n.jpg",
+   "line": 8,
+   "move": "zoomIn",
+   "in": "spin"
+  },
+  {
+   "src": "gm_046n.jpg",
+   "line": 8,
+   "move": "panR",
+   "in": "iris",
+   "word": "TELUR"
+  },
+  {
+   "src": "gm_054.jpg",
+   "line": 9,
+   "move": "tiltDown",
+   "in": "push"
+  },
+  {
+   "src": "gm_052.jpg",
+   "line": 10,
+   "move": "zoomOut",
+   "in": "drop"
+  },
+  {
+   "src": "gm_060.jpg",
+   "line": 10,
+   "move": "panL",
+   "in": "dip",
+   "word": "LOBI"
+  },
+  {
+   "src": "gm_024.jpg",
+   "line": 11,
+   "move": "tiltUp",
+   "in": "slice"
+  },
+  {
+   "src": "gm_047.jpg",
+   "line": 11,
+   "move": "zoomIn",
+   "in": "push",
+   "word": "TINGGAL"
+  }
+ ],
+ "titleStyle": "note",
+ "priceStyle": "sticker",
+ "look": {
+  "name": "lukisan-bunga",
+  "font": "fraunces",
+  "grade": "warm",
+  "grain": 0.03,
+  "vignette": 0.22,
+  "shake": 0.15
+ },
+ "emph": [
+  "170",
+  "LILI",
+  "FLAMBOYAN",
+  "BUNGA",
+  "REBAHAN",
+  "TAMAN",
+  "ADEM",
+  "KACA",
+  "SARAPAN",
+  "TERAS",
+  "TERANG"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "LILI",
+   "fx": "zoom"
+  },
+  {
+   "line": 3,
+   "word": "BUNGA",
+   "fx": "pulse"
+  },
+  {
+   "line": 7,
+   "word": "KACA",
+   "fx": "flash"
+  },
+  {
+   "line": 8,
+   "word": "NASI",
+   "fx": "shake"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "box"
+  },
+  {
+   "line": 2,
+   "style": "emph"
+  },
+  {
+   "line": 3,
+   "style": "slam"
+  },
+  {
+   "line": 4,
+   "style": "note"
+  },
+  {
+   "line": 5,
+   "style": "slam"
+  },
+  {
+   "line": 6,
+   "style": "rambu"
+  },
+  {
+   "line": 7,
+   "style": "stack"
+  },
+  {
+   "line": 8,
+   "style": "karaoke"
+  },
+  {
+   "line": 9,
+   "style": "note"
+  },
+  {
+   "line": 10,
+   "style": "box"
+  },
+  {
+   "line": 11,
+   "style": "emph"
+  }
+ ],
+ "music": {
+  "file": "musik/catchy-fun-guitar-beat.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 11,
+  "word": "LOKASINYA"
+ },
+ "tier": "murah"
+}
