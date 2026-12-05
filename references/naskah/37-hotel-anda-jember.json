@@ -1,0 +1,32 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "dua ratus tiga puluh tiga ribuan": "233 RIBUAN"
+ },
+ "lines": [
+  "Pertama masuk lobi, aku langsung melongo, dindingnya lukisan hutan.",
+  "Ini Hotel Anda, di Jalan Kartini, Kepatihan, Kaliwates.",
+  "Kamarnya mulai dua ratus tiga puluh tiga ribuan semalam, lantainya putih bersih.",
+  "Kasurnya lebar, aku langsung rebahan, empuk banget.",
+  "Di meja ada teko listrik sama gelas, jadi aku seduh teh dulu deh.",
+  "Perlengkapan mandinya ada logo hotelnya, rapi banget.",
+  "Keluar kamar, lorongnya pakai panel ukiran, cahayanya tembus cantik.",
+  "Dari lantai dua, aku lihat halaman tengah yang penuh tanaman gantung.",
+  "Malamnya lampu di halaman nyala semua, adem buat duduk-duduk.",
+  "Terus aku santai di kursi hijau dekat pintu kaca, nyaman banget.",
+  "Nama hotelnya udah aku tempel di lokasi video ini, ketuk aja ya."
+ ]
+}

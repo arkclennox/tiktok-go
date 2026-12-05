@@ -1,0 +1,240 @@
+{
+ "nama": "Hotel Anda",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "Lobi lukisan",
+  "hutan"
+ ],
+ "card": {
+  "photo": "gm_110.jpg",
+  "badge": "Kaliwates",
+  "name": "Hotel Anda",
+  "chips": [
+   "Lobi mural",
+   "Halaman tengah"
+  ],
+  "notes": [],
+  "price": "233.600",
+  "priceNote": "per malam · tiket.com",
+  "button": "Pesan",
+  "from": [
+   3,
+   "RIBUAN"
+  ],
+  "toLineEnd": 3,
+  "countLabel": "MULAI",
+  "stub": "JEMBER"
+ },
+ "shots": [
+  {
+   "src": "gm_009.jpg",
+   "line": 1,
+   "move": "dolly3d",
+   "in": "cut"
+  },
+  {
+   "src": "gm_031.jpg",
+   "line": 1,
+   "word": "DINDINGNYA",
+   "move": "tiltUp",
+   "in": "zoom"
+  },
+  {
+   "src": "gm_041.jpg",
+   "line": 2,
+   "layout": "frame",
+   "move": "zoomOut",
+   "in": "drop",
+   "label": "Jl. R.A. Kartini 40, Kepatihan"
+  },
+  {
+   "src": "gm_052.jpg",
+   "line": 2,
+   "word": "KEPATIHAN",
+   "move": "panL",
+   "in": "whipR"
+  },
+  {
+   "src": "gm_110.jpg",
+   "line": 3,
+   "move": "zoomIn",
+   "in": "push"
+  },
+  {
+   "src": "gm_020.jpg",
+   "line": 4,
+   "move": "panR",
+   "in": "slice"
+  },
+  {
+   "src": "gm_126.jpg",
+   "line": 4,
+   "word": "REBAHAN",
+   "move": "punch",
+   "in": "flash",
+   "punch": [
+    4,
+    "REBAHAN"
+   ]
+  },
+  {
+   "src": "gm_057.jpg",
+   "line": 5,
+   "move": "drift",
+   "in": "dip"
+  },
+  {
+   "src": "gm_018.jpg",
+   "line": 6,
+   "move": "zoomIn",
+   "in": "iris"
+  },
+  {
+   "src": "gm_095.jpg",
+   "line": 7,
+   "move": "tiltDown",
+   "in": "whipL"
+  },
+  {
+   "src": "gm_077.jpg",
+   "line": 7,
+   "word": "CAHAYANYA",
+   "move": "zoomOut",
+   "in": "leak"
+  },
+  {
+   "src": "gm_033.jpg",
+   "line": 8,
+   "move": "panL",
+   "in": "glitch"
+  },
+  {
+   "src": "gm_025.jpg",
+   "line": 8,
+   "word": "TANAMAN",
+   "layout": "split2",
+   "extra": [
+    "gm_058.jpg"
+   ],
+   "move": "drift",
+   "in": "slice"
+  },
+  {
+   "src": "gm_001.jpg",
+   "line": 9,
+   "move": "zoomIn",
+   "in": "dip"
+  },
+  {
+   "src": "gm_073.jpg",
+   "line": 10,
+   "move": "panR",
+   "in": "spin"
+  },
+  {
+   "src": "gm_069.jpg",
+   "line": 11,
+   "move": "zoomOut",
+   "in": "push"
+  }
+ ],
+ "titleStyle": "mask",
+ "priceStyle": "struk",
+ "look": {
+  "name": "mural-hutan",
+  "font": "montserrat",
+  "grade": "cool",
+  "grain": 0.03,
+  "vignette": 0.18,
+  "shake": 0.14
+ },
+ "emph": [
+  "HUTAN",
+  "ANDA",
+  "233",
+  "EMPUK",
+  "TEH",
+  "LOGO",
+  "UKIRAN",
+  "GANTUNG",
+  "LAMPU",
+  "HIJAU"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "MELONGO",
+   "fx": "zoom"
+  },
+  {
+   "line": 4,
+   "word": "REBAHAN",
+   "fx": "pulse"
+  },
+  {
+   "line": 7,
+   "word": "UKIRAN",
+   "fx": "flash"
+  },
+  {
+   "line": 9,
+   "word": "NYALA",
+   "fx": "shake"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "emph"
+  },
+  {
+   "line": 2,
+   "style": "slam"
+  },
+  {
+   "line": 3,
+   "style": "karaoke"
+  },
+  {
+   "line": 4,
+   "style": "note"
+  },
+  {
+   "line": 5,
+   "style": "rambu"
+  },
+  {
+   "line": 6,
+   "style": "typeon"
+  },
+  {
+   "line": 7,
+   "style": "stack"
+  },
+  {
+   "line": 8,
+   "style": "emph"
+  },
+  {
+   "line": 9,
+   "style": "slam"
+  },
+  {
+   "line": 10,
+   "style": "karaoke"
+  },
+  {
+   "line": 11,
+   "style": "note"
+  }
+ ],
+ "music": {
+  "file": "musik/rabbit-bop.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 11,
+  "word": "LOKASI"
+ },
+ "tier": "sedang"
+}
