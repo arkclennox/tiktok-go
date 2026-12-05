@@ -164,6 +164,10 @@ for r in P["title"]:
 c = P["card"]
 if len(c["name"]) > 18: warn.append("nama kamar di kartu terlalu panjang")
 if not re.fullmatch(r"\d{1,3}(\.\d{3})+", c["price"]): err.append("harga kartu harus format 123.456 dan dari sumber nyata (Google Maps/OTA), catat sumbernya")
+if os.path.exists("src/words.json"):  # judul keluar saat kartu masuk (Promo.tsx Title): judul harus sempat terbaca
+    _L = json.load(open("src/words.json"))["lines"][c["from"][0] - 1]
+    _t = next((w["start"] for w in _L["words"] if w["show"] == c["from"][1]), _L["start"])
+    if _t < 1.5: err.append(f"kartu harga masuk {_t:.2f} s -> judul hilang sebelum terbaca (minimal 1,5 s); pakai kata pemicu kartu yang lebih belakang")
 # naskah lisan (pemilik 2026-11-24): partikel obrolan, tanpa daftar panjang, tanpa fasilitas umum sebagai keunggulan
 PART = re.compile(r"\b(kamu|aja|tuh|banget|kok|sih|deh|nih|ya|lho|dong|kan)\b")
 np_ = sum(1 for l in lines if PART.search(l.lower()))

@@ -1,0 +1,32 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "seratus lima ribuan": "105 RIBUAN"
+ },
+ "lines": [
+  "Cuma seratus lima ribuan semalam, bangun pagi aku disambut gunung dari atap.",
+  "Ini Rumah Tidar, di Perumahan Tidar View, Sumbersari.",
+  "Kamarku dapat kasur besar plus kasur tambahan, pas banget buat bertiga.",
+  "Mejanya biru, imut, aku taruh tas di situ deh.",
+  "Keluar kamar, lorongnya terbuka, anginnya langsung kerasa.",
+  "Di bawah ada ruang santai berdinding bata merah, enak buat ngopi.",
+  "Terus aku naik tangga ke atap, eh pemandangannya luas banget.",
+  "Aku berdiri di pagar, gunungnya berjajar di ujung kota.",
+  "Siangnya awan pelan-pelan turun ke puncak, adem kok.",
+  "Terasnya juga hijau, banyak tanaman pot di pinggirnya.",
+  "Kalau mau ngerasain sendiri, ketuk aja lokasinya di video ini."
+ ]
+}

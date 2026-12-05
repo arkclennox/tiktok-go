@@ -1,0 +1,221 @@
+{
+ "nama": "Rumah Tidar Home Stay",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "Bangun pagi",
+  "lihat gunung"
+ ],
+ "card": {
+  "photo": "gm_073.jpg",
+  "badge": "Sumbersari",
+  "name": "Rumah Tidar",
+  "chips": [
+   "Atap pemandangan",
+   "Ruang santai"
+  ],
+  "notes": [],
+  "price": "105.268",
+  "priceNote": "per malam · Traveloka",
+  "button": "Pesan",
+  "from": [
+   1,
+   "BANGUN"
+  ],
+  "toLineEnd": 1,
+  "countLabel": "MULAI",
+  "stub": "JEMBER"
+ },
+ "shots": [
+  {
+   "src": "gm_071.jpg",
+   "line": 1,
+   "move": "roll",
+   "in": "cut"
+  },
+  {
+   "src": "gm_075.jpg",
+   "line": 1,
+   "move": "panR",
+   "in": "dip",
+   "word": "GUNUNG"
+  },
+  {
+   "src": "gm_017.jpg",
+   "line": 2,
+   "move": "zoomOut",
+   "in": "leak",
+   "layout": "frame",
+   "label": "Perum Tidar View A3, Sumbersari"
+  },
+  {
+   "src": "gm_073.jpg",
+   "line": 3,
+   "move": "zoomIn",
+   "in": "spin"
+  },
+  {
+   "src": "gm_020.jpg",
+   "line": 4,
+   "move": "tiltUp",
+   "in": "slice"
+  },
+  {
+   "src": "gm_026.jpg",
+   "line": 5,
+   "move": "tiltDown",
+   "in": "zoom"
+  },
+  {
+   "src": "gm_012.jpg",
+   "line": 6,
+   "move": "panR",
+   "in": "whipL"
+  },
+  {
+   "src": "gm_030.jpg",
+   "line": 7,
+   "move": "drift",
+   "in": "push",
+   "layout": "split2",
+   "extra": [
+    "gm_047.jpg"
+   ]
+  },
+  {
+   "src": "gm_008.jpg",
+   "line": 7,
+   "move": "punch",
+   "in": "iris",
+   "word": "PEMANDANGANNYA",
+   "punch": [
+    7,
+    "PEMANDANGANNYA"
+   ]
+  },
+  {
+   "src": "gm_078.jpg",
+   "line": 8,
+   "move": "panL",
+   "in": "whipR"
+  },
+  {
+   "src": "gm_077.jpg",
+   "line": 9,
+   "move": "zoomOut",
+   "in": "flash"
+  },
+  {
+   "src": "gm_025.jpg",
+   "line": 10,
+   "move": "tiltUp",
+   "in": "glitch"
+  },
+  {
+   "src": "gm_024n.jpg",
+   "line": 11,
+   "move": "zoomOut",
+   "in": "drop",
+   "layout": "frame"
+  }
+ ],
+ "titleStyle": "mask",
+ "priceStyle": "sticker",
+ "look": {
+  "name": "atap-gunung",
+  "font": "anton",
+  "grade": "cool",
+  "grain": 0.03,
+  "vignette": 0.18,
+  "shake": 0.14
+ },
+ "emph": [
+  "105",
+  "GUNUNG",
+  "TIDAR",
+  "BERTIGA",
+  "BIRU",
+  "ANGINNYA",
+  "BATA",
+  "LUAS",
+  "BERJAJAR",
+  "AWAN",
+  "HIJAU"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "GUNUNG",
+   "fx": "zoom"
+  },
+  {
+   "line": 7,
+   "word": "LUAS",
+   "fx": "flash"
+  },
+  {
+   "line": 3,
+   "word": "BERTIGA",
+   "fx": "pulse"
+  },
+  {
+   "line": 9,
+   "word": "ADEM",
+   "fx": "shake"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "typeon"
+  },
+  {
+   "line": 2,
+   "style": "karaoke"
+  },
+  {
+   "line": 3,
+   "style": "note"
+  },
+  {
+   "line": 4,
+   "style": "stack"
+  },
+  {
+   "line": 5,
+   "style": "emph"
+  },
+  {
+   "line": 6,
+   "style": "slam"
+  },
+  {
+   "line": 7,
+   "style": "emph"
+  },
+  {
+   "line": 8,
+   "style": "note"
+  },
+  {
+   "line": 9,
+   "style": "slam"
+  },
+  {
+   "line": 10,
+   "style": "karaoke"
+  },
+  {
+   "line": 11,
+   "style": "typeon"
+  }
+ ],
+ "music": {
+  "file": "musik/tropicorp-advertisement.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 11,
+  "word": "LOKASINYA"
+ },
+ "tier": "murah"
+}

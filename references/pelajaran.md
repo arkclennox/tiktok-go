@@ -109,3 +109,4 @@ Kalau sebuah pelajaran bisa dicek mesin, tambahkan juga ke `template/lint.py` (a
 - 2026-12-05 Mango: foto menu dengan nomor telepon/WA -> crop ke bagian harga saja; caption gaya box/kecil di atas foto berteks putih (menu) tidak terbaca -> pakai gaya besar berkontur (slam/emph); foto toko dengan TV yang menayangkan logo stasiun (CNN) -> crop TV-nya.
 - 2026-12-05 Mulyanus: kartu harga yang masih tampil saat shot frame/polaroid papan nama menutupi logonya -> toLineEnd = baris kartu saja; crop tegak tengah foto resto berakhir di tiang -> crop dulu ke sisi ruangannya.
 - 2026-12-05 Omah Mee: foto 1080x1080 ditolak lint untuk split2 -> pakai frame; foto sarapan dengan merek botol + tulisan 'Shot on' di pojok -> tidak dipakai.
+- 2026-12-05 Rumah Tidar: kartu harga di kata harga baris 1 (0,7 s) menghapus judul sebelum terbaca (Title keluar saat kartu masuk) -> lint.py kini SALAH bila kartu masuk < 1,5 s; mobil tamu di foto papan nama dipotong (gm_024n).
