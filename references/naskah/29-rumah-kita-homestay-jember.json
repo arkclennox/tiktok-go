@@ -1,0 +1,34 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "seratus delapan puluh ribuan": "180 RIBUAN",
+  "homstei": "HOMESTAY",
+  "rumah kita": "RUMAH KITA"
+ },
+ "lines": [
+  "Seratus delapan puluh ribuan semalam, aku dapet homstei yang ada kolamnya.",
+  "Namanya Rumah Kita, di Jalan Srikoyo, Patrang.",
+  "Baru masuk, aku langsung disambut kolam yang dipagari tanaman gantung.",
+  "Masuk kamar, kasurnya putih, bantalnya empuk banget.",
+  "Di pojok ada meja kecil sama bunga anggrek, manis deh.",
+  "Keluar kamar, aku duduk dulu di kursi kayu depan pintu.",
+  "Pagi-pagi aku turun ke kafenya, menunya murah-murah lho.",
+  "Habis itu pindah ke teras, makan sambil lihat yang hijau-hijau.",
+  "Aku nyender di balkon atas, tanaman gantungnya kayak tirai, adem banget.",
+  "Malamnya kolam nyala lampu, aku duduk santai di pinggirnya.",
+  "Klik lokasi di video ini, terus cek sendiri kamarnya ya."
+ ]
+}

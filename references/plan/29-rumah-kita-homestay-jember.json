@@ -1,0 +1,229 @@
+{
+ "nama": "Rumah Kita Homestay",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "180 ribuan",
+  "Ada kolamnya"
+ ],
+ "card": {
+  "photo": "gm_006.jpg",
+  "badge": "Patrang",
+  "name": "Rumah Kita",
+  "chips": [
+   "Kolam renang",
+   "Kafe"
+  ],
+  "notes": [],
+  "price": "182.937",
+  "priceNote": "per malam · HomeToGo",
+  "button": "Pesan",
+  "from": [
+   1,
+   "SEMALAM"
+  ],
+  "toLineEnd": 1,
+  "countLabel": "MULAI",
+  "stub": "JEMBER"
+ },
+ "shots": [
+  {
+   "src": "gm_006.jpg",
+   "line": 1,
+   "move": "dolly3d",
+   "in": "cut"
+  },
+  {
+   "src": "gm_084.jpg",
+   "line": 2,
+   "move": "tiltDown",
+   "in": "drop"
+  },
+  {
+   "src": "gm_009.jpg",
+   "line": 3,
+   "move": "panR",
+   "in": "zoom"
+  },
+  {
+   "src": "gm_063.jpg",
+   "line": 3,
+   "move": "punch",
+   "in": "whipU",
+   "punch": [
+    3,
+    "DIPAGARI"
+   ],
+   "word": "DIPAGARI"
+  },
+  {
+   "src": "gm_015.jpg",
+   "line": 4,
+   "move": "zoomIn",
+   "in": "slice",
+   "layout": "frame",
+   "label": "Kamarku malam ini"
+  },
+  {
+   "src": "gm_044.jpg",
+   "line": 5,
+   "move": "zoomOut",
+   "in": "glitch"
+  },
+  {
+   "src": "gm_069.jpg",
+   "line": 6,
+   "move": "panL",
+   "in": "leak"
+  },
+  {
+   "src": "gm_067.jpg",
+   "line": 7,
+   "move": "drift",
+   "in": "spin"
+  },
+  {
+   "src": "gm_083.jpg",
+   "line": 7,
+   "move": "zoomIn",
+   "in": "iris",
+   "layout": "frame",
+   "label": "Menu kafe Rumah Kita",
+   "word": "MENUNYA"
+  },
+  {
+   "src": "gm_055.jpg",
+   "line": 8,
+   "move": "tiltUp",
+   "in": "flash",
+   "layout": "split2",
+   "extra": [
+    "gm_054.jpg"
+   ]
+  },
+  {
+   "src": "gm_061.jpg",
+   "line": 9,
+   "move": "zoomOut",
+   "in": "whipL"
+  },
+  {
+   "src": "gm_068.jpg",
+   "line": 9,
+   "move": "tiltDown",
+   "in": "dip",
+   "word": "TIRAI"
+  },
+  {
+   "src": "gm_024.jpg",
+   "line": 10,
+   "move": "zoomIn",
+   "in": "zoom"
+  },
+  {
+   "src": "gm_001.jpg",
+   "line": 11,
+   "move": "panR",
+   "in": "slice"
+  }
+ ],
+ "titleStyle": "slam",
+ "priceStyle": "ticket",
+ "look": {
+  "name": "kolam-tirai",
+  "font": "montserrat",
+  "grade": "cool",
+  "grain": 0.03,
+  "vignette": 0.2,
+  "shake": 0.15
+ },
+ "emph": [
+  "180",
+  "KOLAM",
+  "RUMAH",
+  "TANAMAN",
+  "EMPUK",
+  "ANGGREK",
+  "KAYU",
+  "MURAH-MURAH",
+  "HIJAU-HIJAU",
+  "TIRAI",
+  "LAMPU"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "KOLAMNYA",
+   "fx": "zoom"
+  },
+  {
+   "line": 3,
+   "word": "TANAMAN",
+   "fx": "pulse"
+  },
+  {
+   "line": 9,
+   "word": "TIRAI",
+   "fx": "flash"
+  },
+  {
+   "line": 10,
+   "word": "LAMPU",
+   "fx": "shake"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "box"
+  },
+  {
+   "line": 2,
+   "style": "karaoke"
+  },
+  {
+   "line": 3,
+   "style": "note"
+  },
+  {
+   "line": 4,
+   "style": "rambu"
+  },
+  {
+   "line": 5,
+   "style": "slam"
+  },
+  {
+   "line": 6,
+   "style": "note"
+  },
+  {
+   "line": 7,
+   "style": "box"
+  },
+  {
+   "line": 8,
+   "style": "emph"
+  },
+  {
+   "line": 9,
+   "style": "typeon"
+  },
+  {
+   "line": 10,
+   "style": "slam"
+  },
+  {
+   "line": 11,
+   "style": "karaoke"
+  }
+ ],
+ "music": {
+  "file": "musik/tropical-shore-cinematic-edm-music.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 11,
+  "word": "LOKASI"
+ },
+ "tier": "murah"
+}
