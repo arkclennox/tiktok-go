@@ -1,0 +1,237 @@
+{
+ "nama": "Hotel 91 Syariah",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "130 ribuan",
+  "Kamar putih"
+ ],
+ "card": {
+  "photo": "gm_004.jpg",
+  "badge": "Sempusari",
+  "name": "Hotel 91 Syariah",
+  "chips": [
+   "Kafe",
+   "Lobi luas"
+  ],
+  "notes": [],
+  "price": "130.723",
+  "priceNote": "per malam · HomeToGo",
+  "button": "Pesan",
+  "from": [
+   1,
+   "SEMALAM"
+  ],
+  "toLineEnd": 1,
+  "countLabel": "MULAI",
+  "stub": "JEMBER"
+ },
+ "shots": [
+  {
+   "src": "gm_004.jpg",
+   "line": 1,
+   "move": "ramp",
+   "in": "cut"
+  },
+  {
+   "src": "gm_024.jpg",
+   "line": 2,
+   "move": "zoomOut",
+   "in": "iris",
+   "layout": "frame",
+   "label": "Jl. Mataram 19, Sempusari"
+  },
+  {
+   "src": "gm_021.jpg",
+   "line": 3,
+   "move": "panL",
+   "in": "whipU"
+  },
+  {
+   "src": "gm_026.jpg",
+   "line": 4,
+   "move": "zoomIn",
+   "in": "slice"
+  },
+  {
+   "src": "gm_025.jpg",
+   "line": 4,
+   "move": "panR",
+   "in": "zoom",
+   "word": "ENAK"
+  },
+  {
+   "src": "gm_028.jpg",
+   "line": 5,
+   "move": "tiltDown",
+   "in": "dip"
+  },
+  {
+   "src": "gm_033.jpg",
+   "line": 6,
+   "move": "drift",
+   "in": "leak"
+  },
+  {
+   "src": "gm_036.jpg",
+   "line": 6,
+   "move": "zoomIn",
+   "in": "push",
+   "word": "SARAPAN"
+  },
+  {
+   "src": "gm_153.jpg",
+   "line": 7,
+   "move": "tiltUp",
+   "in": "glitch"
+  },
+  {
+   "src": "gm_143.jpg",
+   "line": 7,
+   "move": "panL",
+   "in": "flash",
+   "word": "SAWAH"
+  },
+  {
+   "src": "gm_086.jpg",
+   "line": 8,
+   "move": "zoomOut",
+   "in": "spin",
+   "layout": "split2",
+   "extra": [
+    "gm_050.jpg"
+   ]
+  },
+  {
+   "src": "gm_120.jpg",
+   "line": 9,
+   "move": "panR",
+   "in": "whipL"
+  },
+  {
+   "src": "gm_039.jpg",
+   "line": 9,
+   "move": "zoomIn",
+   "in": "drop",
+   "word": "SEGER"
+  },
+  {
+   "src": "gm_144.jpg",
+   "line": 10,
+   "move": "tiltDown",
+   "in": "iris"
+  },
+  {
+   "src": "gm_001.jpg",
+   "line": 11,
+   "move": "zoomIn",
+   "in": "slice"
+  },
+  {
+   "src": "gm_016.jpg",
+   "line": 11,
+   "move": "tiltUp",
+   "in": "push",
+   "word": "KLIK"
+  }
+ ],
+ "titleStyle": "stamp",
+ "priceStyle": "card",
+ "look": {
+  "name": "putih-sawah",
+  "font": "anton",
+  "grade": "film",
+  "grain": 0.04,
+  "vignette": 0.2,
+  "shake": 0.16
+ },
+ "emph": [
+  "130",
+  "PUTIH",
+  "91",
+  "RESEPSIONIS",
+  "MERAH",
+  "SOFA",
+  "SARAPAN",
+  "SAWAH",
+  "EMPUK",
+  "HIJAU-HIJAU",
+  "BIRU"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "PUTIH",
+   "fx": "zoom"
+  },
+  {
+   "line": 4,
+   "word": "MERAH",
+   "fx": "pulse"
+  },
+  {
+   "line": 7,
+   "word": "SAWAH",
+   "fx": "flash"
+  },
+  {
+   "line": 10,
+   "word": "BIRU",
+   "fx": "shake"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "box"
+  },
+  {
+   "line": 2,
+   "style": "slam"
+  },
+  {
+   "line": 3,
+   "style": "emph"
+  },
+  {
+   "line": 4,
+   "style": "stack"
+  },
+  {
+   "line": 5,
+   "style": "slam"
+  },
+  {
+   "line": 6,
+   "style": "typeon"
+  },
+  {
+   "line": 7,
+   "style": "stack"
+  },
+  {
+   "line": 8,
+   "style": "note"
+  },
+  {
+   "line": 9,
+   "style": "karaoke"
+  },
+  {
+   "line": 10,
+   "style": "note"
+  },
+  {
+   "line": 11,
+   "style": "karaoke"
+  }
+ ],
+ "music": {
+  "file": "musik/blue-sky.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 11,
+  "word": "LOKASINYA"
+ },
+ "tier": "murah"
+}

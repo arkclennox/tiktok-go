@@ -1,0 +1,34 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "seratus tiga puluh ribuan": "130 RIBUAN",
+  "sembilan satu": "91",
+  "dapur sembilan satu": "DAPOER 91"
+ },
+ "lines": [
+  "Seratus tiga puluh ribuan semalam, aku dapet kamar luas yang serba putih.",
+  "Namanya Hotel Sembilan Satu Syariah, di Jalan Mataram, Sempusari.",
+  "Masuk lobi, aku langsung disambut meja resepsionis yang panjang.",
+  "Di kamar, kasurnya putih sama bantal merah, enak buat rebahan.",
+  "Ada sofa juga di pojok kamar, aku selonjoran sebentar deh.",
+  "Pagi-pagi aku turun ke kafe Dapur Sembilan Satu buat sarapan.",
+  "Sambil makan nasi goreng, aku lihat sawah dari jendela, adem banget.",
+  "Habis itu aku santai dulu di sofa lobi yang empuk.",
+  "Terus naik ke lantai atas, hijau-hijau sampai jauh, seger banget.",
+  "Malamnya gedungnya nyala lampu biru, cakep deh.",
+  "Lokasinya ada di video ini, klik aja terus pesan kamarnya ya."
+ ]
+}
