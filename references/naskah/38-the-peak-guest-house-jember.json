@@ -1,0 +1,33 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "seratus sembilan puluh lima ribuan": "195 RIBUAN"
+ },
+ "lines": [
+  "Malam-malam aku sampai, eh lorong tamannya penuh lampu gantung.",
+  "Ini The Peak Guest House, di Perumahan Gunung Batu, Sumbersari.",
+  "Aku ambil kasur kapsul, mulai seratus sembilan puluh lima ribuan semalam aja.",
+  "Tiap kapsul ada tirai gulungnya sendiri, jadi tidur tetap privat kok.",
+  "Tangganya kokoh, naik ke kasur atas gampang banget.",
+  "Kalau mau kamar sendiri juga ada, mejanya panjang, enak buat buka laptop.",
+  "Keluar kamar, aku duduk di sofa cokelat dekat dinding foto keluarga.",
+  "Terus aku naik tangga putar putih itu, foto-foto dulu deh.",
+  "Lapar dikit, aku mampir ke kafenya, dindingnya penuh tanaman.",
+  "Malamnya aku duduk di bangku putih dekat taman, adem banget.",
+  "Pagi aku turun tangga kayu, cahayanya masuk lewat jendela, cantik ya.",
+  "Penasaran? Ketuk tag lokasi di video ini, langsung kelihatan tempatnya."
+ ]
+}

@@ -105,3 +105,4 @@ Kalau sebuah pelajaran bisa dicek mesin, tambahkan juga ke `template/lint.py` (a
 - 2026-12-05 One Bliss: foto mendatar dengan sisi pendek <2074 px (mis. 1688L) atau tegak <1166 px DIPERBESAR di layout full → pakai split2/frame atau foto tegak; pan di foto lebar bisa berakhir di dinding kosong saat kata kunci diucapkan (ganti ke zoomOut).
 - 2026-12-05 Safari: foto sarapan punya kop surat hotel di pojok atas (gm_036) → crop gm_036n; periksa teks kecil di tepi foto makanan/meja.
 - 2026-12-05 Anda: foto meja resepsionis punya watermark fotografer + tanggal di pojok kanan bawah (gm_028) → ganti gm_069; pojok bawah foto profesional juga wajib dicek.
+- 2026-12-05 The Peak: foto mendatar dengan objek di tepi (tangga putar di kiri gm_039) terpotong crop tegak tengah -> crop dulu ke sisi objeknya; punch di foto kapsul gm_057 berakhir di dinding kosong tengah -> buang shot; orang kecil di latar belakang (gm_058) atau badan terpotong di tepi (gm_066) -> ganti/crop.

@@ -1,0 +1,242 @@
+{
+ "nama": "The Peak Guest House",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "Nginep di kapsul",
+  "Sumbersari"
+ ],
+ "card": {
+  "photo": "gm_047.jpg",
+  "badge": "Sumbersari",
+  "name": "The Peak",
+  "chips": [
+   "Kasur kapsul",
+   "Kafe tanaman"
+  ],
+  "notes": [],
+  "price": "195.000",
+  "priceNote": "per malam · Traveloka",
+  "button": "Pesan",
+  "from": [
+   3,
+   "RIBUAN"
+  ],
+  "toLineEnd": 3,
+  "countLabel": "MULAI",
+  "stub": "JEMBER"
+ },
+ "shots": [
+  {
+   "src": "gm_007.jpg",
+   "line": 1,
+   "move": "ramp",
+   "in": "cut"
+  },
+  {
+   "src": "gm_005.jpg",
+   "line": 1,
+   "move": "drift",
+   "in": "zoom",
+   "word": "LAMPU",
+   "layout": "split2",
+   "extra": [
+    "gm_010.jpg"
+   ]
+  },
+  {
+   "src": "gm_041.jpg",
+   "line": 2,
+   "move": "zoomOut",
+   "in": "flash",
+   "layout": "frame",
+   "label": "Perum Gunung Batu H16, Sumbersari"
+  },
+  {
+   "src": "gm_047.jpg",
+   "line": 3,
+   "move": "zoomIn",
+   "in": "glitch"
+  },
+  {
+   "src": "gm_067n.jpg",
+   "line": 4,
+   "move": "tiltDown",
+   "in": "drop"
+  },
+  {
+   "src": "gm_038.jpg",
+   "line": 5,
+   "move": "panR",
+   "in": "leak"
+  },
+  {
+   "src": "gm_003.jpg",
+   "line": 6,
+   "move": "drift",
+   "in": "dip",
+   "layout": "frame"
+  },
+  {
+   "src": "gm_074.jpg",
+   "line": 6,
+   "move": "zoomIn",
+   "in": "push",
+   "word": "MEJANYA"
+  },
+  {
+   "src": "gm_048.jpg",
+   "line": 7,
+   "move": "panL",
+   "in": "slice"
+  },
+  {
+   "src": "gm_055.jpg",
+   "line": 7,
+   "move": "zoomOut",
+   "in": "leak",
+   "word": "DINDING"
+  },
+  {
+   "src": "gm_039n.jpg",
+   "line": 8,
+   "move": "tiltUp",
+   "in": "spin"
+  },
+  {
+   "src": "gm_066n.jpg",
+   "line": 9,
+   "move": "panR",
+   "in": "iris"
+  },
+  {
+   "src": "gm_040.jpg",
+   "line": 9,
+   "move": "zoomIn",
+   "in": "slice",
+   "word": "DINDINGNYA"
+  },
+  {
+   "src": "gm_086n.jpg",
+   "line": 10,
+   "move": "drift",
+   "in": "whipR",
+   "layout": "frame"
+  },
+  {
+   "src": "gm_083.jpg",
+   "line": 11,
+   "move": "tiltDown",
+   "in": "dip"
+  },
+  {
+   "src": "gm_042.jpg",
+   "line": 12,
+   "move": "zoomOut",
+   "in": "whipL"
+  }
+ ],
+ "titleStyle": "stamp",
+ "priceStyle": "ticket",
+ "look": {
+  "name": "kapsul-taman",
+  "font": "anton",
+  "grade": "warm",
+  "grain": 0.03,
+  "vignette": 0.18,
+  "shake": 0.14
+ },
+ "emph": [
+  "LAMPU",
+  "PEAK",
+  "195",
+  "TIRAI",
+  "GAMPANG",
+  "LAPTOP",
+  "KELUARGA",
+  "PUTAR",
+  "TANAMAN",
+  "ADEM",
+  "CAHAYANYA"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "GANTUNG",
+   "fx": "zoom"
+  },
+  {
+   "line": 5,
+   "word": "NAIK",
+   "fx": "pulse"
+  },
+  {
+   "line": 8,
+   "word": "PUTAR",
+   "fx": "flash"
+  },
+  {
+   "line": 10,
+   "word": "ADEM",
+   "fx": "shake"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "note"
+  },
+  {
+   "line": 2,
+   "style": "karaoke"
+  },
+  {
+   "line": 3,
+   "style": "typeon"
+  },
+  {
+   "line": 4,
+   "style": "emph"
+  },
+  {
+   "line": 5,
+   "style": "slam"
+  },
+  {
+   "line": 6,
+   "style": "rambu"
+  },
+  {
+   "line": 7,
+   "style": "box"
+  },
+  {
+   "line": 8,
+   "style": "typeon"
+  },
+  {
+   "line": 9,
+   "style": "rambu"
+  },
+  {
+   "line": 10,
+   "style": "box"
+  },
+  {
+   "line": 11,
+   "style": "emph"
+  },
+  {
+   "line": 12,
+   "style": "slam"
+  }
+ ],
+ "music": {
+  "file": "musik/catchy-fun-guitar-beat.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 12,
+  "word": "LOKASI"
+ },
+ "tier": "sedang"
+}
