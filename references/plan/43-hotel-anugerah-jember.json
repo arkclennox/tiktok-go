@@ -1,0 +1,204 @@
+{
+ "nama": "Hotel Anugerah",
+ "bahan": "../bahan-gmaps",
+ "title": [
+  "Tengah kota",
+  "94 ribuan"
+ ],
+ "card": {
+  "photo": "gm_024n.jpg",
+  "badge": "Kepatihan",
+  "name": "Hotel Anugerah",
+  "chips": [
+   "Ruang santai",
+   "Mushola"
+  ],
+  "notes": [],
+  "price": "94.708",
+  "priceNote": "per malam · OYO",
+  "button": "Pesan",
+  "from": [
+   1,
+   "KAMAR"
+  ],
+  "toLineEnd": 1,
+  "countLabel": "MULAI",
+  "stub": "JEMBER"
+ },
+ "shots": [
+  {
+   "src": "gm_094n.jpg",
+   "line": 1,
+   "move": "roll",
+   "in": "cut"
+  },
+  {
+   "src": "gm_042.jpg",
+   "line": 2,
+   "move": "zoomOut",
+   "in": "zoom",
+   "layout": "frame",
+   "label": "Jl. Trunojoyo, Kepatihan"
+  },
+  {
+   "src": "gm_050.jpg",
+   "line": 3,
+   "move": "tiltDown",
+   "in": "whipL"
+  },
+  {
+   "src": "gm_002.jpg",
+   "line": 4,
+   "move": "zoomIn",
+   "in": "leak"
+  },
+  {
+   "src": "gm_024n.jpg",
+   "line": 5,
+   "move": "tiltUp",
+   "in": "spin"
+  },
+  {
+   "src": "gm_013.jpg",
+   "line": 6,
+   "move": "drift",
+   "in": "iris",
+   "layout": "split2",
+   "extra": [
+    "gm_014.jpg"
+   ]
+  },
+  {
+   "src": "gm_022.jpg",
+   "line": 7,
+   "move": "panR",
+   "in": "drop"
+  },
+  {
+   "src": "gm_033n.jpg",
+   "line": 8,
+   "move": "zoomOut",
+   "in": "slice"
+  },
+  {
+   "src": "gm_015.jpg",
+   "line": 9,
+   "move": "zoomIn",
+   "in": "whipR",
+   "layout": "frame"
+  },
+  {
+   "src": "gm_005n.jpg",
+   "line": 10,
+   "move": "tiltUp",
+   "in": "flash"
+  },
+  {
+   "src": "gm_091n.jpg",
+   "line": 11,
+   "move": "zoomOut",
+   "in": "push",
+   "layout": "frame"
+  }
+ ],
+ "titleStyle": "note",
+ "priceStyle": "card",
+ "look": {
+  "name": "hotel-kota",
+  "font": "fraunces",
+  "grade": "punchy",
+  "grain": 0.03,
+  "vignette": 0.16,
+  "shake": 0.12
+ },
+ "emph": [
+  "94",
+  "KOTA",
+  "ANUGERAH",
+  "KAYU",
+  "PANJANG",
+  "HIJAU",
+  "PINK",
+  "BIRU",
+  "MUSHOLANYA",
+  "TANAMAN",
+  "LUAS"
+ ],
+ "hits": [
+  {
+   "line": 1,
+   "word": "KOTA",
+   "fx": "zoom"
+  },
+  {
+   "line": 4,
+   "word": "PANJANG",
+   "fx": "flash"
+  },
+  {
+   "line": 8,
+   "word": "MUSHOLANYA",
+   "fx": "pulse"
+  },
+  {
+   "line": 10,
+   "word": "LUAS",
+   "fx": "shake"
+  }
+ ],
+ "captions": [
+  {
+   "line": 1,
+   "style": "rambu"
+  },
+  {
+   "line": 2,
+   "style": "typeon"
+  },
+  {
+   "line": 3,
+   "style": "slam"
+  },
+  {
+   "line": 4,
+   "style": "karaoke"
+  },
+  {
+   "line": 5,
+   "style": "typeon"
+  },
+  {
+   "line": 6,
+   "style": "stack"
+  },
+  {
+   "line": 7,
+   "style": "rambu"
+  },
+  {
+   "line": 8,
+   "style": "typeon"
+  },
+  {
+   "line": 9,
+   "style": "rambu"
+  },
+  {
+   "line": 10,
+   "style": "stack"
+  },
+  {
+   "line": 11,
+   "style": "typeon"
+  }
+ ],
+ "music": {
+  "file": "musik/summer-guitar-hip-hop-beat.mp3",
+  "volume": 0.12
+ },
+ "cta": {
+  "line": 11,
+  "word": "ALAMATNYA"
+ },
+ "tier": "murah"
+}

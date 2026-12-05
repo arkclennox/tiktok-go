@@ -110,3 +110,4 @@ Kalau sebuah pelajaran bisa dicek mesin, tambahkan juga ke `template/lint.py` (a
 - 2026-12-05 Mulyanus: kartu harga yang masih tampil saat shot frame/polaroid papan nama menutupi logonya -> toLineEnd = baris kartu saja; crop tegak tengah foto resto berakhir di tiang -> crop dulu ke sisi ruangannya.
 - 2026-12-05 Omah Mee: foto 1080x1080 ditolak lint untuk split2 -> pakai frame; foto sarapan dengan merek botol + tulisan 'Shot on' di pojok -> tidak dipakai.
 - 2026-12-05 Rumah Tidar: kartu harga di kata harga baris 1 (0,7 s) menghapus judul sebelum terbaca (Title keluar saat kartu masuk) -> lint.py kini SALAH bila kartu masuk < 1,5 s; mobil tamu di foto papan nama dipotong (gm_024n).
+- 2026-12-05 Anugerah: banyak foto berlogo OYO di bantal + papan nama dengan 3 nomor telepon -> tidak dipakai; potongan caption CTA typeon 'TINGGAL KETUK ALAMATNYA' terlalu lebar sampai menabrak pin di kiri -> pendekkan kalimat CTA (potongan <= 2 kata panjang).

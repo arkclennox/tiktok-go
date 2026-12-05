@@ -1,0 +1,32 @@
+{
+ "tts": {
+  "provider": "elevenlabs",
+  "voiceId": "iWydkXKoiVtvdn4vLKp9",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+   "stability": 0.4,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.2,
+   "use_speaker_boost": true
+  }
+ },
+ "language": "id",
+ "overlap": 0.3,
+ "replace": {
+  "sembilan puluh empat ribuan": "94 RIBUAN"
+ },
+ "lines": [
+  "Sembilan puluh empat ribuan semalam, aku dapat kamar di tengah kota Jember.",
+  "Ini Hotel Anugerah, di Jalan Trunojoyo, Kepatihan.",
+  "Aku mampir dulu ke meja resepsionis yang dari kayu itu.",
+  "Lorongnya panjang banget, kursi kayu berjajar di depan kamar.",
+  "Kamarku dapat dua kasur, seprainya hijau cerah, seger deh.",
+  "Kamar sebelah beda lagi, seprainya biru sama pink, lucu.",
+  "Sore-sore aku selonjoran di sofa biru ruang santai, enak nih.",
+  "Mau salat juga gampang, musholanya ada di dalam.",
+  "Depan kamarnya tuh banyak tanaman, hijau gitu.",
+  "Terus aku keliling halaman, ternyata luas banget.",
+  "Pengin cobain juga? Ketuk alamatnya di video ini, ya."
+ ]
+}
